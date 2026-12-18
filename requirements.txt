@@ -1,0 +1,14 @@
+python-jobspy
+anthropic>=2.20
+python-docx
+openpyxl
+pyyaml
+pypdf
+pydantic
+charset_normalizer
+google-genai
+streamlit
+fastapi
+uvicorn[standard]
+docx2pdf
+pywin32

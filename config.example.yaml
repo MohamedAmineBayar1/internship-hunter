@@ -1,0 +1,152 @@
+# ---------------------------------------------------------------
+# Internship Hunter configuration
+# ---------------------------------------------------------------
+
+# Your CV: a .md, .txt or .pdf file. Markdown gives the best results.
+cv_path: profile/cv.md
+
+# Extra notes the AI should know about you (not always in a CV).
+# Example: languages, nationality / work-permit status, preferences.
+profile_notes: |
+  Final-year AI engineering student looking for a 6-month (or longer) AI / Machine Learning
+  internship in Europe, starting February, March or April 2027. Research internships are welcome.
+  Not an EU citizen: needs visa sponsorship.
+  Languages: English (fluent), French (intermediate).
+
+# ---------------- Search ----------------
+search:
+  terms:
+    - machine learning intern
+    - AI internship
+    - deep learning internship
+    - data science intern
+    - research intern machine learning
+    - computer vision internship
+    - NLP internship
+    - stage machine learning
+    - stage intelligence artificielle
+    - Praktikum Machine Learning
+    - master thesis machine learning
+
+  # LinkedIn locations (LinkedIn understands "European Union").
+  linkedin_locations:
+    - European Union
+    - Switzerland
+    - United Kingdom
+
+  # Indeed country sites (lowercase names supported by JobSpy).
+  indeed_countries:
+    - france
+    - germany
+    - netherlands
+    - switzerland
+    - uk
+    - spain
+    - belgium
+    - ireland
+    - italy
+    - austria
+    - sweden
+    - denmark
+
+  sites: [linkedin, indeed]   # glassdoor/google can be added, often rate-limited
+  results_per_query: 25
+  hours_old: 168              # only postings from the last 7 days
+  pause_seconds: 4            # politeness delay between queries
+
+# ---------------- Internship rules ----------------
+rules:
+  min_duration_months: 6
+  need_visa_sponsorship: true  # drop postings that say "no sponsorship" / "EU citizens only"
+  start_months: [2, 3, 4]     # February, March, April
+  start_year: 2027
+  # Drop postings whose title contains one of these words.
+  exclude_title_words: [senior, lead, principal, manager, director, head of, staff, phd position]
+
+# ---------------- AI ----------------
+ai:
+  # Who scores postings: gemini (free tier) | claude (paid API)
+  scoring_provider: gemini
+  # Claude settings (used only if scoring_provider: claude, or for `run.py tailor`)
+  model: claude-opus-5-5
+  effort: medium              # low | medium | high
+  max_jobs_to_score_per_run: 60
+  min_fit_score_to_show: 55
+  # Language for tailored documents: "auto" = same language as the posting.
+  document_language: auto   # auto = same language as the posting (French or English)
+
+# ---------------- Gemini (free tier) ----------------
+# Key from https://aistudio.google.com/apikey  ->  setx GEMINI_API_KEY "..."
+# Free-tier content may be used by Google to improve its products.
+gemini:
+  models: [gemini-3.8-flash, gemini-3.6-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite]  # tried in order when a quota runs out
+  pause_seconds: 6
+
+# Extra sources (hunter/sources). All free; Adzuna needs a free key (ADZUNA_APP_ID / ADZUNA_APP_KEY).
+sources:
+  topic_queries: [machine learning, artificial intelligence, deep learning, computer vision, NLP, LLM, data science]
+  eurojobs:      # eurojobs.ai public API: IT jobs from employers' own boards, EU/UK/CH
+    enabled: true
+    queries: [intern, internship, praktikum, stage, stagiaire, thesis]
+    since: 7d
+    max_pages: 2
+    max_details: 40
+    pause_seconds: 4   # their fair-use rule: a few requests a minute
+  freehire:      # freehire.me public API, filtered to EU + UK internships
+    enabled: true
+    posted_within_days: 7
+    limit: 100
+    pause_seconds: 1
+  ats:           # company career pages (Greenhouse / Lever / Ashby public APIs); internships in Europe only
+    enabled: true
+    pause_seconds: 0.5
+    boards:
+      - {ats: greenhouse, token: anthropic, name: Anthropic}
+      - {ats: greenhouse, token: databricks, name: Databricks}
+      - {ats: greenhouse, token: datadog, name: Datadog}
+      - {ats: greenhouse, token: scaleai, name: Scale AI}
+      - {ats: greenhouse, token: celonis, name: Celonis}
+      - {ats: greenhouse, token: adyen, name: Adyen}
+      - {ats: greenhouse, token: helsing, name: Helsing}
+      - {ats: greenhouse, token: graphcore, name: Graphcore}
+      - {ats: greenhouse, token: monzo, name: Monzo}
+      - {ats: greenhouse, token: isomorphiclabs, name: Isomorphic Labs}
+      - {ats: greenhouse, token: dataiku, name: Dataiku}
+      - {ats: greenhouse, token: n26, name: N26}
+      - {ats: greenhouse, token: algolia, name: Algolia}
+      - {ats: greenhouse, token: mirakl, name: Mirakl}
+      - {ats: greenhouse, token: polyai, name: PolyAI}
+      - {ats: lever, token: pigment, name: Pigment}
+      - {ats: lever, token: ekimetrics, name: Ekimetrics}
+      - {ats: lever, token: swile, name: Swile}
+      - {ats: ashby, token: wayve, name: Wayve}
+      - {ats: ashby, token: cohere, name: Cohere}
+      - {ats: ashby, token: perplexity, name: Perplexity}
+      - {ats: ashby, token: alan, name: Alan}
+      - {ats: ashby, token: langchain, name: LangChain}
+      - {ats: ashby, token: elevenlabs, name: ElevenLabs}
+      - {ats: ashby, token: lovable, name: Lovable}
+      - {ats: ashby, token: n8n, name: n8n}
+      - {ats: ashby, token: quantexa, name: Quantexa}
+      - {ats: ashby, token: dust, name: Dust}
+      - {ats: ashby, token: synthesia, name: Synthesia}
+      - {ats: ashby, token: nabla, name: Nabla}
+      - {ats: ashby, token: photoroom, name: Photoroom}
+      - {ats: ashby, token: owkin, name: Owkin}
+      - {ats: ashby, token: poolside, name: Poolside}
+  jobspy_extra:  # HelloWork (France) through JobSpy. Glassdoor answered 403 (blocked) and Google Jobs
+                 # returned nothing when tested on 2026-12-15, so their lists are empty; add countries to retry.
+    enabled: true
+    results_per_query: 30
+    hours_old: 168
+    pause_seconds: 3
+    glassdoor_countries: []   # e.g. [france, germany, uk, netherlands, switzerland, spain, italy, ireland, belgium, austria]
+    glassdoor_terms: [machine learning intern, AI internship]
+    google_countries: []      # e.g. [France, Germany, United Kingdom, Netherlands, Switzerland]
+    google_terms: [machine learning internship, AI research internship]
+    hellowork_terms: [stage machine learning, stage intelligence artificielle, stage data science]
+  adzuna:
+    enabled: true
+    countries: [gb, fr, de, nl, es, it, at, ch, be, pl]
+    queries: [machine learning intern, AI internship, data science intern]
+    pause_seconds: 1

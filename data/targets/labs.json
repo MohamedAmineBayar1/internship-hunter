@@ -1,0 +1,783 @@
+[
+  {
+    "name": "Grenoble INP",
+    "type": "lab",
+    "city": "Grenoble",
+    "country": "France",
+    "website": "https://www.grenoble-inp.fr",
+    "careers_url": "https://grenoble-inp.nous-recrutons.fr/offres-emploi/",
+    "how_published": "Institutional staff and doctoral positions are posted on grenoble-inp.nous-recrutons.fr, while M2 AI internships in joint labs such as LIG are published as PDFs on the MIAI Cluster portal and Inria Jobs.",
+    "machine_readable": "https://grenoble-inp.nous-recrutons.fr/sitemap_index.xml",
+    "offers": [
+      {
+        "title": "Software Testing Applied to AI Applications",
+        "url": "https://miai-cluster.univ-grenoble-alpes.fr/medias/fichier/m2-2027-efelia2_1796112534438-pdf?ID_FICHE=1551110&INLINE=FALSE",
+        "location": "Grenoble (LIG - VASCO team)",
+        "posted": "",
+        "duration": "6 months",
+        "start": "Early 2027",
+        "summary": "M2 research internship at LIG (joint Grenoble INP / UGA lab) developing structured test suites and failure-detection coverage methods for LLM-based software applications.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Traitement et modélisation de données hétérogènes pour observer les impacts sanitaires du changement climatique à La Réunion",
+        "url": "https://miai-cluster.univ-grenoble-alpes.fr/medias/fichier/2026-11-13-offre-stage-m2-miaido_1796025113397-pdf?ID_FICHE=1551110&INLINE=FALSE",
+        "location": "La Tronche / Grenoble (LIG - SANGRIA team)",
+        "posted": "",
+        "duration": "6 mois",
+        "start": "2027-02",
+        "summary": "M2 internship in the SANGRIA team at LIG combining heterogeneous climate, environmental, socio-economic, and health datasets to map exposure and model climate-health impacts.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Apprentissage guidé par des concepts pour l’analyse d’images médicales avec peu de données annotées",
+        "url": "https://miai-cluster.univ-grenoble-alpes.fr/medias/fichier/offre-stage-mrim-pm-2027-mulhem_1791965055264-pdf?ID_FICHE=1551110&INLINE=FALSE",
+        "location": "Grenoble (LIG - MRIM team)",
+        "posted": "",
+        "duration": "6 mois",
+        "start": "2027-01",
+        "summary": "M2 internship on hybrid AI combining pretrained vision-language models and explicit clinical concepts for low-annotation medical image analysis.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Internship: Active Learning for Fundational PDE Surrogates",
+        "url": "https://jobs.inria.fr/public/classic/fr/offres/2026-10713",
+        "location": "Saint-Martin-d'Hères / Grenoble (Inria DataMove)",
+        "posted": "",
+        "duration": "6 mois",
+        "start": "2027-02-01",
+        "summary": "Master internship developing PyTorch/JAX deep learning and active learning algorithms to train generic neural PDE surrogate models from physics/CFD simulations.",
+        "ai_relevance": "high"
+      }
+    ],
+    "notes": "grenoble-inp.nous-recrutons.fr lists 18+ staff/PhD/CDD postings and 0 student internships; G-SCOP (www.g-scop.grenoble-inp.fr) actively refused connections and GIPSA-lab (www.gipsa-lab.grenoble-inp.fr) failed TLS verification. Joint lab LIG M2 AI offers are listed on MIAI Cluster (https://miai-cluster.univ-grenoble-alpes.fr/opportunites/stages-m1-et-m2/) and Inria Jobs."
+  },
+  {
+    "name": "IMT Mines Albi – Centre RAPSODEE",
+    "type": "lab",
+    "city": "Albi",
+    "country": "France",
+    "website": "https://www.imt-mines-albi.fr",
+    "careers_url": "https://www.imt-mines-albi.fr/fr/offres-emplois-imt-mines-albi",
+    "how_published": "All IMT Mines Albi and Centre RAPSODEE job and M2 internship offers are published via an embedded Institut Mines-Télécom Recruitee widget.",
+    "machine_readable": "https://institutminestelecom.recruitee.com/api/offers",
+    "offers": [
+      {
+        "title": "Stage : Construction automatique de modèles de processus hospitaliers multi- flux par grands modèles de langage (LLM)",
+        "url": "https://institutminestelecom.recruitee.com/o/stage-construction-automatique-de-modeles-de-processus-hospitaliers-multi-flux-par-grands-modeles-de-langage-llm",
+        "location": "Albi",
+        "posted": "2026-11-05",
+        "duration": "5 à 6 mois",
+        "start": "2027-02",
+        "summary": "HOPAL internship at IMT Mines Albi CGI (with Télécom SudParis SAMOVAR) using large language models to automatically construct multi-flow hospital emergency process models from HIS traces.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Stage M2 : Optimisation de l’implantation de l’offre de soins en zones rurales",
+        "url": "https://institutminestelecom.recruitee.com/o/stage-m2-optimisation-de-limplantation-de-loffre-de-soins-en-zones-rurales",
+        "location": "Albi",
+        "posted": "2026-11-27",
+        "duration": "",
+        "start": "",
+        "summary": "M2 internship at IMT Mines Albi CGI (MATAARI project) developing spatial optimization and modeling methods to improve healthcare facility allocation in rural areas.",
+        "ai_relevance": "medium"
+      },
+      {
+        "title": "Stage M2 : Développement et changement d’échelle de films de chitosane pour applications sur les voies muqueuses (Projet MUCOFILM)",
+        "url": "https://institutminestelecom.recruitee.com/o/stage-m2-developpement-et-changement-dechelle-de-films-de-chitosane-pour-applications-sur-les-voies-muqueuses-projet-mucofilm",
+        "location": "Albi",
+        "posted": "2026-12-09",
+        "duration": "5 à 6 mois",
+        "start": "2027-02",
+        "summary": "Centre RAPSODEE M2 internship focused on formulation and scale-up of mucoadhesive chitosan biomedical films (experimental process engineering, non-AI).",
+        "ai_relevance": "low"
+      }
+    ],
+    "notes": "Centre RAPSODEE (https://rapsodee.imt-mines-albi.fr/fr) routes job/internship listings to IMT Mines Albi's Recruitee board. Its sole current RAPSODEE-specific offer (MUCOFILM) is biomaterials/process engineering, while the LLM and optimization internships at Albi are hosted by Centre de Génie Industriel (CGI)."
+  },
+  {
+    "name": "INRAE",
+    "type": "lab",
+    "city": "Paris",
+    "country": "France",
+    "website": "https://www.inrae.fr",
+    "careers_url": "https://jobs.inrae.fr/listingOffre?inrae_prod_created_date_desc%5BrefinementList%5D%5Bfield_offer_agreement%5D%5B0%5D=Stage",
+    "how_published": "All INRAE internships across its research centres and units are centrally published on the jobs.inrae.fr portal backed by a public Algolia search index.",
+    "machine_readable": "https://DVUTVWXJFU-dsn.algolia.net/1/indexes/inrae_prod_created_date_desc/query",
+    "offers": [
+      {
+        "title": "Stage M2 - Simulation sociale par LLM pour la modélisation des comportements des acteurs face aux risques couplés feux de forêt / inondations",
+        "url": "https://jobs.inrae.fr/ot-31222",
+        "location": "Toulouse-Auzeville (MIAT, Occitanie)",
+        "posted": "2026-12-15",
+        "duration": "6 mois",
+        "start": "2027-04-01",
+        "summary": "M2 internship at INRAE MIAT designing a hybrid behavioral module coupling cognitive architectures and LLMs on the GAMA multi-agent platform for crisis simulation.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Stage : Recherche et implémentation d’algorithmes pour des problèmes de multi-agent pathfinding",
+        "url": "https://jobs.inrae.fr/ot-31209",
+        "location": "Clermont-Auvergne-Rhône-Alpes (TSCF)",
+        "posted": "2026-12-14",
+        "duration": "5 mois",
+        "start": "2027-03-01",
+        "summary": "Internship at UR TSCF developing and implementing multi-agent trajectory coverage and pathfinding algorithms for autonomous agricultural fleet coordination.",
+        "ai_relevance": "medium"
+      },
+      {
+        "title": "Stage : Segmentation faiblement supervisée des cultures et adventices",
+        "url": "https://jobs.inrae.fr/ot-31158",
+        "location": "Clermont-Auvergne-Rhône-Alpes (TSCF / TETIS)",
+        "posted": "2026-12-02",
+        "duration": "6 mois",
+        "start": "2027-02-01",
+        "summary": "Computer vision internship building a weakly supervised semantic segmentation pipeline in PyTorch/TensorFlow using multi-label classification, CAM pseudo-masks, and SAM refinement.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Stage M2 : Cartographie nationale des déterminants du ruissellement basée sur l’analyse de données pluviométriques, hydrométriques et piézométriques",
+        "url": "https://jobs.inrae.fr/ot-31109",
+        "location": "Orléans / Centre-Val de Loire (INFO&SOLS)",
+        "posted": "2026-11-25",
+        "duration": "6 mois",
+        "start": "2027-02-15",
+        "summary": "M2 data science internship with INRAE INFO&SOLS and BRGM analyzing nationwide hydrological and climate datasets to map surface runoff drivers.",
+        "ai_relevance": "medium"
+      },
+      {
+        "title": "Stage : Développement de modèles d'Intelligence Artificielle pour la détection d'adventices",
+        "url": "https://jobs.inrae.fr/ot-31096",
+        "location": "Clermont-Auvergne-Rhône-Alpes (TSCF)",
+        "posted": "2026-11-23",
+        "duration": "6 mois",
+        "start": "2027-02-01",
+        "summary": "AI and robotics internship developing PyTorch deep learning models for weed detection on geolocated field images acquired via mobile robotic platforms.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Développement d’un prototype d’informatique embarquée pour la prédiction de pannes des équipements frigorifiques",
+        "url": "https://jobs.inrae.fr/ot-31077",
+        "location": "Antony, Île-de-France (FRISE)",
+        "posted": "2026-11-20",
+        "duration": "6 mois",
+        "start": "2027-02-01",
+        "summary": "Internship in the DEFI project designing compact embedded AI/ML architectures for predictive maintenance and fault prediction on refrigeration equipment.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Stage : Caractérisation par télédétection optique et Lidar d’infrastructures agroécologiques et de leur impact sur la biodiversité",
+        "url": "https://jobs.inrae.fr/ot-31063",
+        "location": "Montpellier, Occitanie (UMR TETIS)",
+        "posted": "2026-11-19",
+        "duration": "6 mois",
+        "start": "2027-03-01",
+        "summary": "Internship at UMR TETIS exploiting multimodal optical remote sensing and LiDAR sensor data to characterize agroecological infrastructure and biodiversity.",
+        "ai_relevance": "medium"
+      },
+      {
+        "title": "Stage M2 : Apprentissage par renforcement pour la simulation de développement du système racinaire",
+        "url": "https://jobs.inrae.fr/ot-31049",
+        "location": "Toulouse, Occitanie (MIAT)",
+        "posted": "2026-11-17",
+        "duration": "5 à 6 mois",
+        "start": "2027-03-01",
+        "summary": "M2 internship at INRAE MIAT modeling root system growth as a partially observable sequential decision problem (POMDP) and training reinforcement learning algorithms.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Intership (M2) on ordinal regression models for transition matrix in HMM",
+        "url": "https://jobs.inrae.fr/ot-31042",
+        "location": "Toulouse, Occitanie (MIAT)",
+        "posted": "2026-11-17",
+        "duration": "",
+        "start": "2027-03-01",
+        "summary": "M2 statistical machine learning internship at INRAE MIAT extending ordinal regression models to Hidden Markov Model transition matrices and EM estimation.",
+        "ai_relevance": "high"
+      }
+    ],
+    "notes": "92 active Stage offers were found via INRAE's public Algolia index at time of check; the 9 offers above are the strongest AI/ML/LLM/computer vision/data science matches for Feb–Apr 2027."
+  },
+  {
+    "name": "INSA Rennes",
+    "type": "lab",
+    "city": "Rennes",
+    "country": "France",
+    "website": "https://www.insa-rennes.fr",
+    "careers_url": "https://www.insa-rennes.fr/recrutements.html",
+    "how_published": "Institutional recruitment is hosted on insa-rennes.nous-recrutons.fr, while research internships in partner labs (IRISA, IETR) are posted on Inria Jobs or handled via direct team inquiries.",
+    "machine_readable": "https://insa-rennes.nous-recrutons.fr/sitemap_index.xml",
+    "offers": [
+      {
+        "title": "Master internship: Uncertainty-Aware Video Processing for Structural Health Monitoring",
+        "url": "https://jobs.inria.fr/public/classic/fr/offres/2026-10649",
+        "location": "Rennes (Inria / I4S team)",
+        "posted": "",
+        "duration": "6 mois",
+        "start": "2027-02-01",
+        "summary": "Master research internship at the Inria Centre at University of Rennes (I4S team) developing uncertainty-aware video-based motion processing for structural health monitoring.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Analyse du mouvement et animation du Mirmillon",
+        "url": "https://jobs.inria.fr/public/classic/fr/offres/2026-10605",
+        "location": "Rennes (IRISA / Inria)",
+        "posted": "",
+        "duration": "5 mois",
+        "start": "2027-02-10",
+        "summary": "M2/engineering internship co-supervised by an IRISA researcher on motion capture analysis, biomechanics, and virtual environment character animation.",
+        "ai_relevance": "medium"
+      }
+    ],
+    "notes": "insa-rennes.nous-recrutons.fr/offres-emploi/ currently lists only 1 staff CDD and no internships. IRISA (https://www.irisa.fr/faire-un-stage-lirisa) directs applicants to Inria Jobs and direct team contacts; IETR (https://www.ietr.fr/recrutement) could not be scraped because it is protected by an Anubis proof-of-work anti-bot gate."
+  },
+  {
+    "name": "Institut Pasteur",
+    "type": "lab",
+    "city": "Paris",
+    "country": "France",
+    "website": "https://www.pasteur.fr",
+    "careers_url": "https://research.pasteur.fr/en/jobs/?position=master-student",
+    "how_published": "Master internships in research units are posted on research.pasteur.fr/en/jobs/ (WordPress with RSS), while staff and engineering roles are published on emploi.pasteur.fr.",
+    "machine_readable": "https://emploi.pasteur.fr/handlers/offerRss.ashx?LCID=1036",
+    "offers": [
+      {
+        "title": "Generative and foundation models for neurophysiological signals",
+        "url": "https://research.pasteur.fr/en/job/generative-and-foundation-models-for-neurophysiological-signals/",
+        "location": "Paris",
+        "posted": "2026-09-15",
+        "duration": "",
+        "start": "",
+        "summary": "Master Student position in the Decision and Bayesian Computation – Epiméthée unit (Computational Biology / Neuroscience) focused on generative and foundation models for neurophysiological signals.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Identifying disease-associated behavioral signatures in Drosophila larval models of neurological disorders",
+        "url": "https://research.pasteur.fr/en/job/identifying-disease-associated-behavioral-signatures-in-drosophila-larval-models-of-neurological-disorders/",
+        "location": "Paris",
+        "posted": "2026-06-30",
+        "duration": "6 months",
+        "start": "",
+        "summary": "6-month Master 2 internship in the Neural Circuits & Behavior team using high-throughput behavioral assays and machine learning analysis to identify neurological disease signatures.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "M2 internship offer: Emergence, Stability and Resilience in Biological Systems: A Dynamical Systems Approach",
+        "url": "https://research.pasteur.fr/en/job/m2-internship-offer-emergence-stability-and-resilience-in-biological-systems-a-dynamical-systems-approach/",
+        "location": "Paris",
+        "posted": "2026-09-10",
+        "duration": "",
+        "start": "",
+        "summary": "M2 theoretical/mathematical biology internship jointly hosted by Microenvironment & Immunity and Physics of Biological Function units studying nonlinear dynamical systems.",
+        "ai_relevance": "low"
+      }
+    ],
+    "notes": "research.pasteur.fr/en/feed/ provides an RSS feed for the research site and emploi.pasteur.fr provides profile/location RSS feeds (no active student stages on emploi.pasteur.fr RSS). A fourth Master 2 listing on malaria genomic epidemiology deep learning had an expired 2026-10-02 deadline."
+  },
+  {
+    "name": "IPHC – CNRS / Université de Strasbourg",
+    "type": "lab",
+    "city": "Strasbourg",
+    "country": "France",
+    "website": "https://www.iphc.cnrs.fr",
+    "careers_url": "https://iphc.cnrs.fr/emplois-et-stages/",
+    "how_published": "Master internship proposals are published as PDFs directly on iphc.cnrs.fr/emplois-et-stages/, while contractual positions are listed via CNRS Emploi.",
+    "machine_readable": "https://emploi.cnrs.fr/RSS/Offres.ashx",
+    "offers": [
+      {
+        "title": "Search for the production of two Higgs bosons in association with a top-quark pair (ttHH) in the CMS experiment",
+        "url": "https://iphc.cnrs.fr/wp-content/uploads/2026/12/Stage_CMS_ttHH_2027.pdf",
+        "location": "Strasbourg",
+        "posted": "2026-12-10",
+        "duration": "4 months",
+        "start": "2027",
+        "summary": "M2 internship analyzing LHC CMS Run 3 collision data using ML-based reconstruction for signal-background rejection and transformer approaches for jet assignment.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Cross-calibration of gravitational wave detectors with astrophysical events",
+        "url": "https://iphc.cnrs.fr/wp-content/uploads/2026/11/OGMA_stageM2_Virgo_Instru_2026-27.pdf",
+        "location": "Strasbourg",
+        "posted": "2026-12-10",
+        "duration": "",
+        "start": "2027",
+        "summary": "M2 internship in the OGMA Virgo group working on LIGO/Virgo astrophysical event cross-calibration and the realtime MBTA signal analysis pipeline.",
+        "ai_relevance": "low"
+      },
+      {
+        "title": "Analysis of Zr(n, xnγ) data recorded with GRAPhEME for cross section extraction",
+        "url": "https://iphc.cnrs.fr/wp-content/uploads/2026/11/Sujet-M2-DNR-2027-Zr.pdf",
+        "location": "Strasbourg",
+        "posted": "2026-12-10",
+        "duration": "",
+        "start": "2027",
+        "summary": "M2 nuclear physics data analysis internship using Python and ROOT to extract reaction cross sections from experimental gamma-ray detector spectra.",
+        "ai_relevance": "low"
+      },
+      {
+        "title": "Etude du rôle des matières organiques naturelles sur la rétention et la mobilité du cobalt dans les milieux aquatiques",
+        "url": "https://iphc.cnrs.fr/wp-content/uploads/2026/10/Offre-stage-M2_Etude-du-role-des-matieres-organiques-naturelles-sur-la-retention-et-la-mobilite-du-cobalt-dans-les-milieux-aquatiques_IPHC.pdf",
+        "location": "Strasbourg",
+        "posted": "",
+        "duration": "",
+        "start": "2027",
+        "summary": "M2 analytical and environmental chemistry internship studying cobalt mobility in aquatic environments (non-AI).",
+        "ai_relevance": "low"
+      }
+    ],
+    "notes": "Page updated 2026-12-04; PDF Last-Modified headers for the physics topics are 2026-12-10. No UMR7178 internships appear in the CNRS RSS feed."
+  },
+  {
+    "name": "Laboratoire Ampère – CNRS / Université de Lyon",
+    "type": "lab",
+    "city": "Écully (Lyon)",
+    "country": "France",
+    "website": "https://www.ampere-lab.fr",
+    "careers_url": "https://www.ampere-lab.fr/fr/page/offres-demploi",
+    "how_published": "PhD and M2 internship topics are posted directly as PDF files on ampere-lab.fr/fr/page/offres-demploi.",
+    "machine_readable": "",
+    "offers": [
+      {
+        "title": "Développement d’un système IoT autonome alimenté par pile à combustible microbienne : récupération d’énergie et communication adaptative",
+        "url": "https://www.ampere-lab.fr/sites/ampere/files/document/Stage2627-02.pdf",
+        "location": "Écully (École Centrale de Lyon)",
+        "posted": "2026-11-06",
+        "duration": "4 à 6 mois",
+        "start": "2026-11",
+        "summary": "M2 hardware/embedded internship in team IS2E designing an autonomous IoT sensor node powered by microbial fuel cells with adaptive energy management (non-AI).",
+        "ai_relevance": "low"
+      },
+      {
+        "title": "Vieillissement calendaire de cellules sodium-ion : rôle de la température, du temps et du type de collecteur de courant",
+        "url": "https://www.ampere-lab.fr/sites/ampere/files/document/Stage2627-06.pdf",
+        "location": "Villeurbanne (Campus Doua)",
+        "posted": "2026-11-24",
+        "duration": "6 mois",
+        "start": "2027-02",
+        "summary": "6-month electrochemistry internship studying calendar aging of sodium-ion battery cells via impedance spectroscopy (non-AI).",
+        "ai_relevance": "low"
+      },
+      {
+        "title": "Conception et mise en œuvre d’un convertisseur DC/DC opérant à très hautes fréquences de découpage",
+        "url": "https://www.ampere-lab.fr/sites/ampere/files/document/Stage2627-01_0.pdf",
+        "location": "Villeurbanne (Campus Doua)",
+        "posted": "2026-11-06",
+        "duration": "6 mois",
+        "start": "2027-02",
+        "summary": "Power electronics M2 internship designing a very-high-frequency GaN DC/DC converter (non-AI; PDF body mentions 2026 while listing page states Feb 2027).",
+        "ai_relevance": "low"
+      },
+      {
+        "title": "Evaluation de l’effet des champs magnétiques pulsés sur la microcirculation sanguine et la perfusion des tissus",
+        "url": "https://www.ampere-lab.fr/sites/ampere/files/document/Stage2627-03_2.pdf",
+        "location": "Écully (École Centrale de Lyon)",
+        "posted": "2026-11-06",
+        "duration": "",
+        "start": "2027-01",
+        "summary": "Bioengineering M2 internship studying pulsed magnetic field effects on endothelial cells in vitro (non-AI).",
+        "ai_relevance": "low"
+      },
+      {
+        "title": "Caractérisations physiques avancées de couches de GaN et de Ga2O3",
+        "url": "https://www.ampere-lab.fr/sites/ampere/files/document/Stage2627-05.pdf",
+        "location": "Villeurbanne (Campus Doua)",
+        "posted": "2026-11-06",
+        "duration": "",
+        "start": "2027-03",
+        "summary": "Semiconductor materials physics internship characterizing GaN and Ga2O3 layers (non-AI).",
+        "ai_relevance": "low"
+      }
+    ],
+    "notes": "5 M2 internships are currently listed on the lab page (PDFs dated Nov 2026 via Last-Modified headers); none are AI/ML-focused (all are electrical engineering, materials, or bioengineering)."
+  },
+  {
+    "name": "Laboratoire ICPEES – Université de Strasbourg / CNRS",
+    "type": "lab",
+    "city": "Strasbourg",
+    "country": "France",
+    "website": "https://icpees.unistra.fr",
+    "careers_url": "https://icpees.unistra.fr/recrutement/",
+    "how_published": "Recruitment announcements (mainly PhD and postdoc positions) are posted under icpees.unistra.fr/recrutement/ with an RSS feed, and CNRS contract roles appear on emploi.cnrs.fr.",
+    "machine_readable": "https://icpees.unistra.fr/feed.xml",
+    "offers": [],
+    "notes": "Currently lists only 2 PhD offers (March 2026) and a 4-month chemistry researcher CDD; no active M2 internship offers were found on icpees.unistra.fr or in CNRS RSS for UMR7515."
+  },
+  {
+    "name": "Laboratoire Roberval – UTC",
+    "type": "lab",
+    "city": "Compiègne",
+    "country": "France",
+    "website": "https://www.utc.fr",
+    "careers_url": "https://roberval.utc.fr/",
+    "how_published": "Laboratoire Roberval has no dedicated public internship board on roberval.utc.fr; UTC institutional jobs are posted on utc.recruitee.com while student internship intake runs through UTC's internal depot portal.",
+    "machine_readable": "https://utc.recruitee.com/api/offers",
+    "offers": [],
+    "notes": "roberval.utc.fr/le-laboratoire/ and /sitemap_index.xml return 404, and wp-json/wp/v2/posts returns 401. utc.recruitee.com lists 17 staff/research CDDs and 0 internships; no Roberval (UMR7337) internships appeared in CNRS RSS."
+  },
+  {
+    "name": "LAGEPP – Université Lyon 1 / CNRS",
+    "type": "lab",
+    "city": "Villeurbanne",
+    "country": "France",
+    "website": "https://lagepp.univ-lyon1.fr",
+    "careers_url": "https://lagepp.univ-lyon1.fr/le-labo/emplois",
+    "how_published": "Lab internships, PhD, and contract openings are listed on the French LAGEPP emplois page (K-Sup portal) with PDF attachments, while university-wide staff roles are on recrutement.univ-lyon1.fr.",
+    "machine_readable": "https://lagepp.univ-lyon1.fr/servlet/com.jsbsoft.jtf.core.SG?PROC=RECHERCHE&ACTION=VALIDER&%23ECRAN_LOGIQUE%23=RECHERCHE&OBJET=offresstagesemplois&STAGE=1&CODE_RUBRIQUE=1672993496276&FROM=0&RH=1672993496276",
+    "offers": [
+      {
+        "title": "Développement de formulations lipidiques permettant d’améliorer la biodisponibilité des médicaments par voie orale",
+        "url": "https://lagepp.univ-lyon1.fr/le-labo/emplois/developpement-de-formulations-lipidiques-permettant-dameliorer-la-biodisponibilite-des-medicaments-par-voie-orale",
+        "location": "Villeurbanne",
+        "posted": "",
+        "duration": "6 mois",
+        "start": "2027-01",
+        "summary": "Pharmaceutical process engineering internship developing and characterizing lipid formulations for oral drug bioavailability (non-AI; stated deadline 2026-11-19).",
+        "ai_relevance": "low"
+      }
+    ],
+    "notes": "Note that the English mirror (lagepp.univ-lyon1.fr/en/lagepp/jobs) is empty; active offers only appear on the French page (/le-labo/emplois), which also lists an AI Data Scientist CDD (HOMEOCARE) but no AI internships. One offer removed on 2026-12-15: its page returned 404."
+  },
+  {
+    "name": "PROMES-CNRS",
+    "type": "lab",
+    "city": "Perpignan",
+    "country": "France",
+    "website": "https://www.promes.cnrs.fr",
+    "careers_url": "https://www.promes.cnrs.fr/emploi/stages/",
+    "how_published": "Master 2 and engineering internships are published directly on promes.cnrs.fr/emploi/stages/ (with PDF subjects) and on emploi.cnrs.fr.",
+    "machine_readable": "https://www.promes.cnrs.fr/feed/",
+    "offers": [
+      {
+        "title": "Offre de Stage Master 2 ou équivalent – Apprentissage de représentations événementielles et identification de modèles probabilistes pour le diagnostic des défauts photovoltaïques",
+        "url": "https://www.promes.cnrs.fr/offre-de-stage-master-2-ou-equivalent-apprentissage-de-representations-evenementielles-et-identification-de-modeles-probabilistes-pour-le-diagnostic-des-defauts-photovoltaiques/",
+        "location": "Perpignan",
+        "posted": "2026-12-03",
+        "duration": "6 mois",
+        "start": "2027-01",
+        "summary": "M2/engineering internship developing signal discretization, unsupervised representation learning, and probabilistic finite-state model inference for photovoltaic fault diagnosis.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Offre de stage niveau master 2 (H/F) - Développement d’un système de télémétrie temps réel pour le diagnostic de procédé d’un réacteur plasma RF basé sur les données",
+        "url": "https://emploi.cnrs.fr/Offres/PASS/UPR8521-MICBRE-001/Default.aspx",
+        "location": "Perpignan",
+        "posted": "2026-11-24",
+        "duration": "5 mois",
+        "start": "2027-02-01",
+        "summary": "M2 internship building a Python instrument acquisition pipeline, synchronized real-time telemetry database, and monitoring interface for data-driven RF plasma reactor diagnostics.",
+        "ai_relevance": "medium"
+      }
+    ],
+    "notes": "promes.cnrs.fr/emploi/stages/ also lists 6 non-AI solar thermal, optical fiber, and thermophotovoltaic M2 internships posted Oct–Nov 2026."
+  },
+  {
+    "name": "Sorbonne Université",
+    "type": "lab",
+    "city": "Paris",
+    "country": "France",
+    "website": "https://www.sorbonne-universite.fr",
+    "careers_url": "https://scai.sorbonne-universite.fr/jobs",
+    "how_published": "AI internships are published on the Sorbonne Cluster for Artificial Intelligence (SCAI) jobs portal (JSON API), on individual lab pages such as LIP6, and via Inria Paris joint-team listings.",
+    "machine_readable": "https://scai.sorbonne-universite.fr/api/v1/jobs?page_size=50",
+    "offers": [
+      {
+        "title": "Internship: Toward Certified Robustness of LLMs Against Jailbreak Attacks",
+        "url": "https://scai.sorbonne-universite.fr/jobs/internship-toward-certified-robustness-of-llms-against-jailbreak-attacks",
+        "location": "Paris (SCAI x ANSSI)",
+        "posted": "",
+        "duration": "4 to 6 months",
+        "start": "2027-04-01",
+        "summary": "Research internship at SCAI in collaboration with ANSSI investigating formal robustness guarantees and certified defenses for LLM agents against jailbreak attacks.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Internship: Understanding deep learning-assisted pigment identification of painted artworks through explainable AI",
+        "url": "https://scai.sorbonne-universite.fr/jobs/internship-understanding-deep-learning-assisted-pigment-identification-of-painted-artworks-through-explainable-ai",
+        "location": "Paris (LCPMR, Sorbonne Université)",
+        "posted": "",
+        "duration": "6 months",
+        "start": "2027-03",
+        "summary": "M2 internship applying explainable AI (XAI) methods to interpret deep learning models used for pigment identification in painted artworks.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Stagiaire M2 en traitement et analyse de données électroencéphalographiques et réalisation d'expériences d'interfaces cerveau-ordinateur (BCI)",
+        "url": "https://jobs.inria.fr/public/classic/fr/offres/2026-10776",
+        "location": "Paris (ICM / Inria NERV team)",
+        "posted": "",
+        "duration": "6 mois",
+        "start": "2027-01-18",
+        "summary": "M2 internship at Paris Brain Institute (ICM, Sorbonne Université campus) running BCI experiments and applying signal processing and statistical data analysis to EEG data.",
+        "ai_relevance": "medium"
+      },
+      {
+        "title": "Security-Oriented Differential Analysis of Binary Updates",
+        "url": "https://www.lip6.fr/recherche/emploi-fiche.php?ident=E154",
+        "location": "Paris (LIP6 - MoVe team)",
+        "posted": "",
+        "duration": "",
+        "start": "",
+        "summary": "Research internship in the BINTRACE project (LIP6 MoVe team, LORIA, S3NS) developing incremental binary update validation and formal security verification (non-AI).",
+        "ai_relevance": "low"
+      }
+    ],
+    "notes": "recrutement.sorbonne-universite.fr/fr/index.html failed TLS verification (missing local issuer certificate). SCAI's React SPA exposes all postings cleanly via /api/v1/jobs; an older SCAI listing (internship-ml-bioactive-peptides) targets Feb/Mar 2026 and was excluded."
+  },
+  {
+    "name": "Télécom SudParis",
+    "type": "lab",
+    "city": "Évry / Palaiseau",
+    "country": "France",
+    "website": "https://www.telecom-sudparis.eu",
+    "careers_url": "https://www.telecom-sudparis.eu/recrutement/",
+    "how_published": "School and SAMOVAR lab openings are centralized on the Institut Mines-Télécom Recruitee portal linked from telecom-sudparis.eu/recrutement/.",
+    "machine_readable": "https://institutminestelecom.recruitee.com/api/offers",
+    "offers": [
+      {
+        "title": "Stage : Construction automatique de modèles de processus hospitaliers multi- flux par grands modèles de langage (LLM)",
+        "url": "https://institutminestelecom.recruitee.com/o/stage-construction-automatique-de-modeles-de-processus-hospitaliers-multi-flux-par-grands-modeles-de-langage-llm",
+        "location": "Albi / Évry (IMT Mines Albi CGI & Télécom SudParis SAMOVAR)",
+        "posted": "2026-11-05",
+        "duration": "5 à 6 mois",
+        "start": "2027-02",
+        "summary": "Collaborative IMT internship (HOPAL project) involving Télécom SudParis's SAMOVAR lab and IMT Mines Albi CGI to build multi-flow hospital process models using LLMs.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Stagiaire en gestion des admissions et expérience Candidat – Stage de 6 mois",
+        "url": "https://institutminestelecom.recruitee.com/o/stagiaire-gestion-admissions-experience-candidat-stage-6-mois",
+        "location": "Évry",
+        "posted": "2026-12-09",
+        "duration": "6 mois",
+        "start": "",
+        "summary": "6-month administrative internship in admissions and candidate experience at the Évry campus (non-AI).",
+        "ai_relevance": "low"
+      }
+    ],
+    "notes": "SAMOVAR (https://samovar.telecom-sudparis.eu/index.php/recrutement/) points directly to institutminestelecom.recruitee.com. No standalone technical AI internships are currently posted for Évry/Palaiseau beyond the joint HOPAL LLM project."
+  },
+  {
+    "name": "Toulouse INP",
+    "type": "lab",
+    "city": "Toulouse",
+    "country": "France",
+    "website": "https://www.inp-toulouse.fr",
+    "careers_url": "https://toulouse-inp.nous-recrutons.fr/offres-emploi/",
+    "how_published": "Institutional staff roles are posted on toulouse-inp.nous-recrutons.fr, while research internships in associated Toulouse labs (LAAS-CNRS, IRIT) are published on LAAS's job board, EURAXESS, or CNRS Emploi.",
+    "machine_readable": "https://toulouse-inp.nous-recrutons.fr/feed/",
+    "offers": [
+      {
+        "title": "Offre de stage Master 2 (+ possibilité de continuité sur une thèse doctorale) – 2027: onctions de Christoffel et analyse par intervalles pour la classification robuste de systèmes multi-agents",
+        "url": "https://www.laas.fr/fr/offres/offre-de-stage-master-2-possibilit%C3%A9-de-continuit%C3%A9-sur-une-th%C3%A8se-doctorale-2027-onctions-de-christoffel-et-analyse-par-intervalles-pour-la-classification-robuste-de-syst%C3%A8mes-multi-agents/",
+        "location": "Toulouse (LAAS-CNRS)",
+        "posted": "2026-12-08",
+        "duration": "5 à 6 mois",
+        "start": "2027-03-01",
+        "summary": "M2 research internship at LAAS-CNRS (associated with Toulouse INP) applying Christoffel functions and interval analysis to robust classification and fault detection in multi-agent systems.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Classification et explicabilité des modèles de Deep Learning pour l'aide à la détection du mélanome à partir d'images dermoscopiques",
+        "url": "https://www.laas.fr/fr/offres/classification-et-explicabilit%C3%A9-des-mod%C3%A8les-de-deep-learning-pour-laide-%C3%A0-la-d%C3%A9tection-du-m%C3%A9lanome-%C3%A0-partir-dimages-dermoscopiques/",
+        "location": "Toulouse (LAAS-CNRS)",
+        "posted": "2026-12-01",
+        "duration": "6 mois",
+        "start": "2027-04",
+        "summary": "6-month M2 computer vision internship at LAAS-CNRS training and explaining CNN/deep learning classifiers on ISIC and HAM10000 dermoscopic datasets for melanoma detection.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "M2 : Développement de techniques de mise en forme du verre par laser femtoseconde (H/F)",
+        "url": "https://emploi.cnrs.fr/Offres/PASS/UPR8001-SAMCHA-008/Default.aspx",
+        "location": "Toulouse (LAAS-CNRS)",
+        "posted": "2026-12-15",
+        "duration": "",
+        "start": "",
+        "summary": "M2 photonics/laser physics internship at LAAS-CNRS on femtosecond laser glass shaping (non-AI).",
+        "ai_relevance": "low"
+      }
+    ],
+    "notes": "toulouse-inp.nous-recrutons.fr lists only 2 staff CDDs. IMFT (www.imft.fr) failed TLS certificate verification, and IRIT (www.irit.fr/informations-pratiques/recrutements/) directs candidates to EURAXESS and CNRS Emploi. LAAS-CNRS (associated with Toulouse INP) maintains an active internship list at https://www.laas.fr/offres/."
+  },
+  {
+    "name": "Université de Bordeaux",
+    "type": "lab",
+    "city": "Bordeaux",
+    "country": "France",
+    "website": "https://www.u-bordeaux.fr",
+    "careers_url": "https://www.u-bordeaux.fr/universite/travailler-a-l-universite/offres-demploi",
+    "how_published": "University staff jobs are listed on u-bordeaux.fr/universite/travailler-a-l-universite/offres-demploi, while AI/ML/data research internships in joint labs (IMB, LaBRI, SISTM) are published via Centre Inria de l'université de Bordeaux on jobs.inria.fr.",
+    "machine_readable": "",
+    "offers": [
+      {
+        "title": "Internship: Development of neural network-based methods for hybrid mechanistic models learning in population setting: application to the analysis of germinal center activity triggered by vaccination from preclinical/clinical data",
+        "url": "https://jobs.inria.fr/public/classic/fr/offres/2026-10810",
+        "location": "Bordeaux (Inria / SISTM)",
+        "posted": "",
+        "duration": "5 mois",
+        "start": "2027-02-01",
+        "summary": "M2 internship in Python developing neural network methods for hybrid mechanistic-ML modeling of clinical/preclinical immunology data.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Internship: Dirichlet Process Mixture Madel of Negative Binomial distributions for clustering single-cell RNA-seq data in immunological studies",
+        "url": "https://jobs.inria.fr/public/classic/fr/offres/2026-10712",
+        "location": "Bordeaux (Inria / SISTM - u-bordeaux.fr)",
+        "posted": "",
+        "duration": "6 mois",
+        "start": "2027-02-01",
+        "summary": "5–6 month M2 statistical machine learning internship supervised by Université de Bordeaux researchers developing Bayesian mixture clustering models for scRNA-seq data.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Internship: Development of non-parametric methods for the evaluation of surrogate markers in the non-continuous data setting",
+        "url": "https://jobs.inria.fr/public/classic/fr/offres/2026-10711",
+        "location": "Bordeaux (Inria / SISTM - u-bordeaux.fr)",
+        "posted": "",
+        "duration": "6 mois",
+        "start": "2027-01-01",
+        "summary": "6-month M2 biostatistics/data science internship supervised by Université de Bordeaux researchers developing non-parametric surrogate marker evaluation methods.",
+        "ai_relevance": "medium"
+      },
+      {
+        "title": "Stage M2 Reconstruction des propriétés élastiques anisotropes en combinant méthodes d'inversion déterministes et apprentissage",
+        "url": "https://jobs.inria.fr/public/classic/fr/offres/2026-10794",
+        "location": "Bordeaux / Pau (Inria Makutu & ONERA)",
+        "posted": "",
+        "duration": "7 mois",
+        "start": "2027-03-01",
+        "summary": "7-month M2 research internship combining deterministic inverse methods and machine learning to reconstruct anisotropic elastic properties.",
+        "ai_relevance": "high"
+      }
+    ],
+    "notes": "u-bordeaux.fr/universite/travailler-a-l-universite/offres-demploi currently displays no open postings, and LaBRI (labri.fr) has no active public internship board. The 4 active offers above are hosted via Centre Inria de l'université de Bordeaux (3 supervised by @u-bordeaux.fr faculty)."
+  },
+  {
+    "name": "Université de Montpellier",
+    "type": "lab",
+    "city": "Montpellier",
+    "country": "France",
+    "website": "https://www.umontpellier.fr",
+    "careers_url": "https://umontpellier.nous-recrutons.fr/offres-emploi/",
+    "how_published": "University staff positions are published on umontpellier.nous-recrutons.fr (WordPress RSS/sitemaps), LIRMM routes candidates to spontaneous applications, and joint lab UMR Espace-Dev publishes M2 AI/remote-sensing internships on espace-dev.fr.",
+    "machine_readable": "https://www.espace-dev.fr/feed/",
+    "offers": [
+      {
+        "title": "Offre de stage M2 – Intelligence artificielle et annotation sémantique d’images satellitaires : développement d’un système RAG pour l’exploration des données spatiales",
+        "url": "https://www.espace-dev.fr/news/offre-de-stage-m2-intelligence-artificielle-et-annotation-semantique-dimages-satellitaires-developpement-dun-systeme-rag-pour-lexploration-des-donnees-spatiales/",
+        "location": "Montpellier (UMR Espace-Dev, Maison de la télédétection)",
+        "posted": "2026-11-19",
+        "duration": "5 à 6 mois",
+        "start": "2027-02",
+        "summary": "M2/engineering internship combining computer vision and generative AI to semantically annotate satellite imagery and build a RAG geospatial knowledge system.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Offre de stage Master 2 – GeoRabIA",
+        "url": "https://www.espace-dev.fr/news/offre-de-stage-master-2-georabia/",
+        "location": "Montpellier (UMR Espace-Dev)",
+        "posted": "2026-11-18",
+        "duration": "6 mois",
+        "start": "",
+        "summary": "6-month M2 internship applying geospatial/ecological foundation models (SatCLIP, TaxaBind) and ML/deep learning models to rabies risk mapping.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Stage Master 2 – Projet Cascades",
+        "url": "https://www.espace-dev.fr/news/stage-master-2-projet-cascades/",
+        "location": "Montpellier (UMR Espace-Dev, Maison de la télédétection)",
+        "posted": "2026-11-10",
+        "duration": "6 mois",
+        "start": "",
+        "summary": "6-month M2 data science and Python image-processing internship enhancing the Cascades satellite surface-water mapping platform.",
+        "ai_relevance": "medium"
+      },
+      {
+        "title": "Offre de stage M2 – Estimation de niveaux d’eau à partir d’imagerie satellitaire et évaluation des cartes obtenues à partir des données SWOT",
+        "url": "https://www.espace-dev.fr/news/offre-de-stage-m2-estimation-de-niveaux-deau-a-partir-dimagerie-satellitaire-et-evaluation-des-cartes-obtenues-a-partir-des-donnees-swot/",
+        "location": "Montpellier (UMR Espace-Dev, Maison de la télédétection)",
+        "posted": "2026-12-03",
+        "duration": "6 mois",
+        "start": "",
+        "summary": "6-month M2 remote-sensing data processing internship automating water-level estimation from Sentinel-1/2 and SWOT satellite observations.",
+        "ai_relevance": "medium"
+      }
+    ],
+    "notes": "umontpellier.nous-recrutons.fr lists only staff CDD openings. LIRMM (lirmm.fr/recrutement-au-lirmm/) uses a spontaneous application process (its CS department subpage returns 404). UMR Espace-Dev (joint UM/IRD) actively publishes M2 AI/remote-sensing stages."
+  },
+  {
+    "name": "Université de Technologie de Compiègne (UTC)",
+    "type": "lab",
+    "city": "Compiègne",
+    "country": "France",
+    "website": "https://www.utc.fr",
+    "careers_url": "https://utc.recruitee.com/offres-demploi",
+    "how_published": "UTC staff and research contracts are published via utc.recruitee.com (JSON API), while student internships are handled via an internal depot portal and lab pages such as Heudiasyc.",
+    "machine_readable": "https://utc.recruitee.com/api/offers",
+    "offers": [],
+    "notes": "utc.recruitee.com/api/offers currently lists 17 fixed-term contracts (including Heudiasyc AI/robotics faculty/engineer roles) and 0 internships; Heudiasyc (https://www.hds.utc.fr/recrutement/) invites spontaneous inquiries at heudiasyc@hds.utc.fr."
+  },
+  {
+    "name": "Université Grenoble Alpes",
+    "type": "lab",
+    "city": "Grenoble",
+    "country": "France",
+    "website": "https://www.univ-grenoble-alpes.fr",
+    "careers_url": "https://miai-cluster.univ-grenoble-alpes.fr/opportunites/stages-m1-et-m2/",
+    "how_published": "University-wide jobs are listed on emploi.univ-grenoble-alpes.fr, while AI M1/M2 research internships across UGA laboratories (LIG, SYMME) are centralized as PDFs on miai-cluster.univ-grenoble-alpes.fr and Inria Jobs.",
+    "machine_readable": "https://www.univ-grenoble-alpes.fr/adminsite/webservices/export_rss.jsp?NOMBRE=10&CODE_RUBRIQUE=589794739900719&LANGUE=0",
+    "offers": [
+      {
+        "title": "Traitement et modélisation de données hétérogènes pour observer les impacts sanitaires du changement climatique à La Réunion",
+        "url": "https://miai-cluster.univ-grenoble-alpes.fr/medias/fichier/2026-11-13-offre-stage-m2-miaido_1796025113397-pdf?ID_FICHE=1551110&INLINE=FALSE",
+        "location": "La Tronche / Grenoble (LIG - SANGRIA team)",
+        "posted": "",
+        "duration": "6 mois",
+        "start": "2027-02",
+        "summary": "M2 internship in LIG's SANGRIA team combining heterogeneous climate, environmental, and health datasets to model climate-health impacts.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Software Testing Applied to AI Applications",
+        "url": "https://miai-cluster.univ-grenoble-alpes.fr/medias/fichier/m2-2027-efelia2_1796112534438-pdf?ID_FICHE=1551110&INLINE=FALSE",
+        "location": "Grenoble (LIG - VASCO team)",
+        "posted": "",
+        "duration": "6 months",
+        "start": "Early 2027",
+        "summary": "M2 research internship at LIG developing structured test suites and behavioral coverage criteria for LLM-based software applications.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Apprentissage guidé par des concepts pour l’analyse d’images médicales avec peu de données annotées",
+        "url": "https://miai-cluster.univ-grenoble-alpes.fr/medias/fichier/offre-stage-mrim-pm-2027-mulhem_1791965055264-pdf?ID_FICHE=1551110&INLINE=FALSE",
+        "location": "Grenoble (LIG - MRIM team)",
+        "posted": "",
+        "duration": "6 mois",
+        "start": "2027-01",
+        "summary": "M2 internship on hybrid AI combining pretrained vision-language models and clinical concepts for medical image analysis with scarce labels.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Automatisation et validation d’un banc de pliage en l’air",
+        "url": "https://miai-cluster.univ-grenoble-alpes.fr/medias/fichier/offre-stage-m2-deepplasticity-pliage_1796893035566-pdf?ID_FICHE=1551110&INLINE=FALSE",
+        "location": "Annecy (SYMME - MIAI DeepPlasticity chair)",
+        "posted": "",
+        "duration": "4 à 6 mois",
+        "start": "ASAP",
+        "summary": "M2 internship under the MIAI DeepPlasticity chair focused on PLC automation and experimental validation of an air-bending test bench (low direct AI work).",
+        "ai_relevance": "low"
+      },
+      {
+        "title": "Internship: Active Learning for Fundational PDE Surrogates",
+        "url": "https://jobs.inria.fr/public/classic/fr/offres/2026-10713",
+        "location": "Saint-Martin-d'Hères / Grenoble (Inria DataMove)",
+        "posted": "",
+        "duration": "6 mois",
+        "start": "2027-02-01",
+        "summary": "Master internship developing PyTorch/JAX deep learning and active learning algorithms for neural PDE surrogate models.",
+        "ai_relevance": "high"
+      }
+    ],
+    "notes": "emploi.univ-grenoble-alpes.fr handles university staff/PhD recruitment, whereas AI M1/M2 internships are centralized on UGA's MIAI Cluster portal and Inria Grenoble (LIG offers overlap with Grenoble INP)."
+  }
+]

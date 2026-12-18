@@ -1,0 +1,927 @@
+[
+  {
+    "name": "Air Liquide",
+    "type": "company",
+    "city": "Paris",
+    "country": "France",
+    "website": "https://www.airliquide.com",
+    "careers_url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer",
+    "ats": "workday",
+    "ats_details": {
+      "url": "https://airliquidehr.wd3.myworkdayjobs.com/wday/cxs/airliquidehr/AirLiquideExternalCareer/jobs",
+      "tenant": "airliquidehr",
+      "site": "AirLiquideExternalCareer",
+      "id": "",
+      "api_tested": "yes – returned 235 jobs"
+    },
+    "offers": [
+      {
+        "title": "STAGE- GenAI/AgenticAI Analyst/Scientist (H/F)",
+        "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Bagneux/STAGE--GenAI-AgenticAI-Analyst-Scientist--H-F-_R10106060",
+        "location": "France, Bagneux",
+        "posted": "2026-12-01",
+        "duration": "",
+        "start": "",
+        "summary": "Internship in the Healthcare Data & AI Office working on Generative AI and Agentic AI solutions for Air Liquide Home Healthcare subsidiaries under the supervision of the AI Scientific Director.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Stage - Intelligence Artificielle appliquée à la simulation numérique H/F",
+        "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Les-Loges-en-Josas/Stage---Surrogate-modeling-par-IA-d-coulements-de-gaz--H-F-_R10104875",
+        "location": "France, Les Loges-en-Josas",
+        "posted": "2026-11-25",
+        "duration": "",
+        "start": "",
+        "summary": "R&D exploratory internship at Campus Innovation Paris exploring geometric deep learning and surrogate models (MeshGraphNets, Geo-FNO, TransSolver, Nvidia PhysicsNeMo) on 2D CFD gas-flow datasets.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Stage - R&D - Conception de systèmes IA pour l'ingénierie des procédés industriels (H/F)",
+        "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Les-Loges-en-Josas/Stage---R-D---Conception-de-systmes-IA-pour-l-ingnierie-des-procds-industriels--H-F-_R10103561",
+        "location": "France, Les Loges-en-Josas",
+        "posted": "2026-11-02",
+        "duration": "",
+        "start": "",
+        "summary": "R&D internship designing a hybrid multi-agent, NLP/LLM/GraphRAG, and optimization prototype with hallucination evaluation and a Streamlit PoC for industrial process engineering.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Stage – Développement d’outil IA & Python pour la capture du CO2 H/F",
+        "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Les-Loges-en-Josas/Stage---Dveloppement-d-outil-IA---Python-pour-la-capture-du-CO2-H-F_R10105471",
+        "location": "France, Les Loges-en-Josas",
+        "posted": "2026-11-26",
+        "duration": "",
+        "start": "",
+        "summary": "R&D internship building Python AI surrogate models trained on ProSimPlus simulation and pilot data to accelerate CO2 capture unit design and performance prediction.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Stage Ingénieur Logiciel & Vision - Modernisation et IA du contrôle qualité (Go / Python / React) H/F",
+        "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Antony/Stage-Ingnieur-Logiciel---Vision---Modernisation-et-IA-du-contrle-qualit--Go---Python---React--H-F_R10105888",
+        "location": "France, Antony",
+        "posted": "2026-11-27",
+        "duration": "",
+        "start": "",
+        "summary": "Internship developing a computer-vision AI decision-support algorithm alongside camera systems and Go/Python/React tooling to improve automated quality control on a medical manufacturing line.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Stage - Ingénieur(e) Développement Logiciel Embarqué / Conception d'un pipeline pour L’IA embarquée (NPU) H/F",
+        "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Antony/Stage---Ingnieur-e--Dveloppement-Logiciel-Embarqu---Conception-d-un-pipeline-pour-L-IA-embarque--NPU--H-F_R10103863",
+        "location": "France, Antony",
+        "posted": "2026-10-28",
+        "duration": "",
+        "start": "",
+        "summary": "R&D embedded AI internship building a data engineering, DVC MLOps, and model optimization pipeline for an ARM+NPU medical respiratory device.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Stage - Analyste processus estimation & IA",
+        "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Sassenage/Stage---Analyste-processus-estimation---IA_R10105286",
+        "location": "France, Sassenage",
+        "posted": "2026-11-26",
+        "duration": "",
+        "start": "",
+        "summary": "Internship auditing cost-estimation workflows in Cryogenic Technologies & Solutions and building AI proofs of concept to optimize proposal estimation.",
+        "ai_relevance": "medium"
+      },
+      {
+        "title": "Stage - Déploiement IA et migration informatique H/F",
+        "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-ECHIROLLES/Stage---Dploiement-IA-et-migration-informatique_R10105972",
+        "location": "France, Echirolles",
+        "posted": "2026-12-01",
+        "duration": "6 months",
+        "start": "2027-01",
+        "summary": "Engineering internship deploying Gemini-based AI tools and Google Apps Script automation to support engineering-office workflows and Office-to-Google migration.",
+        "ai_relevance": "medium"
+      },
+      {
+        "title": "Stage - AI Specialist (H/F)",
+        "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Bagneux/Stage---AI-Specialist--H-F-_R10103849",
+        "location": "France, Bagneux",
+        "posted": "2026-10-26",
+        "duration": "",
+        "start": "",
+        "summary": "AI adoption and enablement internship supporting Gemini in Google Workspace rollout, prompt libraries, and AI training across Air Liquide Home Healthcare.",
+        "ai_relevance": "medium"
+      },
+      {
+        "title": "Data Analyst - Stage (H/F)",
+        "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Bagneux/Data-Analyst---Stage--H-F-_R10104524",
+        "location": "France, Bagneux",
+        "posted": "2026-11-05",
+        "duration": "",
+        "start": "",
+        "summary": "Data science and analytics internship at ALHIST handling commercial dynamics analysis, pricing, simulations, and data quality analyses.",
+        "ai_relevance": "medium"
+      },
+      {
+        "title": "Data Analyst & Quality - Internship (H/F)",
+        "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Bagneux/Data-Analyst---Quality---Internship--H-F-_R10104522",
+        "location": "France, Bagneux",
+        "posted": "2026-11-04",
+        "duration": "",
+        "start": "",
+        "summary": "Data Solutions internship at ALHIST supporting standardized BI reporting and data quality across 35 home-healthcare subsidiaries worldwide.",
+        "ai_relevance": "medium"
+      },
+      {
+        "title": "Stage - Sales & Marketing Data Coordinator H/F",
+        "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Paris/Stage---Sales---Marketing-Data-Coordinator-H-F_R10101538",
+        "location": "France, Paris",
+        "posted": "2026-11-10",
+        "duration": "",
+        "start": "",
+        "summary": "Data governance internship aligning canonical sales and marketing data models across geographies to support BI and future AI initiatives.",
+        "ai_relevance": "low"
+      },
+      {
+        "title": "Stage- Gestion de Projet - Déploiement ERP Achats & Data H/F",
+        "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Paris/Stage--Gestion-de-Projet---Dploiement-ERP-Achats---Data-H-F_R10105072",
+        "location": "France, Paris",
+        "posted": "2026-11-24",
+        "duration": "",
+        "start": "",
+        "summary": "Digital procurement project internship focused on European ERP rollout, data mapping, and procurement data quality governance.",
+        "ai_relevance": "low"
+      },
+      {
+        "title": "Stage - Real Estate Project and Data Manager H/F",
+        "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Paris/Stage---Sige-social----Real-Estate-Project-and-Data-Manager-H-F_R10102488",
+        "location": "France, Paris",
+        "posted": "2026-11-25",
+        "duration": "",
+        "start": "",
+        "summary": "Data management and Power BI reporting internship maintaining the group CoStar real-estate database and cross-system data workflows.",
+        "ai_relevance": "low"
+      }
+    ],
+    "notes": "Workday CXS API requires a valid session cookie and CSRF token (Cloudflare/WAF returns 429 to raw Python httpx POSTs without session cookies or rapid bursts, but succeeds via curl/browser session). Total open global jobs: 235; 'stage' search returned 201 results."
+  },
+  {
+    "name": "Airbus",
+    "type": "company",
+    "city": "Toulouse",
+    "country": "France",
+    "website": "https://www.airbus.com",
+    "careers_url": "https://ag.wd3.myworkdayjobs.com/Airbus",
+    "ats": "workday",
+    "ats_details": {
+      "url": "https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs",
+      "tenant": "ag",
+      "site": "Airbus",
+      "id": "",
+      "api_tested": "yes – returned 151 jobs"
+    },
+    "offers": [
+      {
+        "title": "STAGE 2027 - Assistant GenAI pour Outil de Definition de Système Industriel (F/H)",
+        "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/STAGE-2027---Assistant-GenAI-pour-Outil-de-Definition-de-Systme-Industriel--F-H-_JR10445790",
+        "location": "Toulouse, France",
+        "posted": "2026-12-08",
+        "duration": "",
+        "start": "2027",
+        "summary": "Internship at Airbus Commercial Aircraft (Toulouse Saint-Martin) developing a Generative AI assistant integrated with the DEFIS industrial system design and modelling platform.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Stage 2027 - Stage Ingénieur en développement et industrialisation de solutions basées sur l'IA pour répondre aux besoins AIT (H/F)",
+        "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/Stage-2027---Stage-Ingnieur-en-dveloppement-et-industrialisation-de-solutions-bases-sur-l-IA-pour-rpondre-aux-besoins-AIT--H-F-_JR10441720",
+        "location": "Toulouse, France",
+        "posted": "2026-12-11",
+        "duration": "",
+        "start": "2027",
+        "summary": "Internship at Airbus Defence & Space (Astrolabe, Toulouse) developing and industrializing AI-based solutions to improve avionics and payload Assembly, Integration & Testing (AIT) preparation.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "STAGE 2027 Déploiement de l'Intelligence Artificielle sur un site de production",
+        "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/STAGE-2027-Dploiement-de-l-Intelligence-Artificielle-sur-un-site-de-production_JR10443609",
+        "location": "Le Bourget, Paris Area, France",
+        "posted": "2026-11-26",
+        "duration": "6 months",
+        "start": "2027-01",
+        "summary": "Internship at Airbus Helicopters (Paris-Le Bourget) developing and deploying AI recommendation engines and text-data analysis tools to optimize production flows and non-conformity management.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "STAGE 2027 - Ingénieur data et procédés composites (ALL GENDER)",
+        "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Nantes-Area/STAGE-2027---Ingnieur-Data---Procds-Composites--ALL-GENDER-_JR10446763",
+        "location": "Nantes, France",
+        "posted": "2026-12-15",
+        "duration": "5-6 months",
+        "start": "2027-02",
+        "summary": "Internship at Airbus Atlantic (Nantes) building predictive models and data analyses of clean-room temperature/humidity and HVAC control parameters for composite manufacturing.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "STAGE 2027 - Ingénieur en digitalisation et IA en production (ALL GENDER)",
+        "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Nantes-Area/STAGE-2027---Ingnieur-Digitalisation---IA-en-Production--All-Gender-_JR10446267",
+        "location": "Nantes, France",
+        "posted": "2026-12-10",
+        "duration": "5-6 months",
+        "start": "2027-02",
+        "summary": "Internship at Airbus Atlantic (Nantes) adapting and deploying Airbus AI and digital tools and programming custom interfaces for A320/A321 air-inlet production lines.",
+        "ai_relevance": "medium"
+      },
+      {
+        "title": "STAGE 2027 Archtecte Data en intelligence Multi sources (F/H)",
+        "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/STAGE-2027-Archtecte-Data-en-intelligence-Multi-sources--F-H-_JR10440064",
+        "location": "Elancourt, Paris Area, France",
+        "posted": "2026-12-10",
+        "duration": "6 months",
+        "start": "2027-02",
+        "summary": "Internship at Airbus Defence and Space (Elancourt) designing and developing a microservice-based data architecture for multi-source information fusion.",
+        "ai_relevance": "medium"
+      },
+      {
+        "title": "ATR – Internship 2027 – AI and structural in -service repairs",
+        "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR---Internship-2027---AI-and-structural-in--service-repairs_JR10450722",
+        "location": "Blagnac, Toulouse Area, France",
+        "posted": "2026-10-16",
+        "duration": "",
+        "start": "2027",
+        "summary": "Internship at ATR (Blagnac) evaluating and improving AI-assisted retrieval of historical aircraft structural repair cases for in-service engineering.",
+        "ai_relevance": "medium"
+      },
+      {
+        "title": "Stage 2027 - Impact environnemental de l'IA (All Gender)",
+        "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/Stage-2027----Impact-environnemental-de-l-IA--All-Gender-_JR10448670",
+        "location": "Toulouse, France",
+        "posted": "2026-11-09",
+        "duration": "",
+        "start": "2027",
+        "summary": "Internship at Airbus Protect (Toulouse) estimating the carbon/environmental footprint of internal AI PoCs and scoping an assessment tool for external AI services.",
+        "ai_relevance": "medium"
+      },
+      {
+        "title": "STAGE 2027 - Digitalisation & Intelligence Artificielle en milieu RH (H/F)",
+        "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/STAGE-2027---Charg-e--d-Amlioration-Numrique---Innovation-RH--h-f-_JR10444078",
+        "location": "Toulouse, France",
+        "posted": "2026-12-09",
+        "duration": "6 months",
+        "start": "2027",
+        "summary": "Internship at Airbus Commercial Aircraft (Toulouse St Martin) automating and simplifying local HR workflows on the FAL-WB assembly line using digital and AI tools.",
+        "ai_relevance": "low"
+      },
+      {
+        "title": "STAGE 2027 - Ingénieur Industriel - Data Analytics / BI (h/f)",
+        "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/STAGE-2027---Ingnieur-Industriel---Data-Analytics---BI--h-f-_JR10443666",
+        "location": "Toulouse, France",
+        "posted": "2026-12-08",
+        "duration": "",
+        "start": "2027",
+        "summary": "Industrial engineering data analytics and BI internship at Airbus Commercial Aircraft (Toulouse St Martin) focused on production time management (MTM) and digitalization.",
+        "ai_relevance": "low"
+      }
+    ],
+    "notes": "Workday CXS API is behind Cloudflare TLS fingerprinting (Python httpx received 429, while curl.exe with session cookies succeeded). Queries 'stage AI France' (151 hits), 'internship AI France' (141), 'stage data France' (61), and 'stage IA France' (34) returned many more pages beyond the top 20 per query; these 10 represent verified AI/Data STAGE 2027 offers inspected."
+  },
+  {
+    "name": "Alstom",
+    "type": "company",
+    "city": "Saint-Ouen-sur-Seine",
+    "country": "France",
+    "website": "https://www.alstom.com",
+    "careers_url": "https://jobsearch.alstom.com/",
+    "ats": "successfactors",
+    "ats_details": {
+      "url": "https://jobsearch.alstom.com/search/?q=stage&optionsFacetsDD_country=FR",
+      "tenant": "",
+      "site": "jobsearch.alstom.com",
+      "id": "",
+      "api_tested": "no"
+    },
+    "offers": [
+      {
+        "title": "Stage 6 mois - Ingénieur.e Recherche IA (F/H)",
+        "url": "https://jobsearch.alstom.com/job/Villeurbanne-Stage-6-mois-Ing%C3%A9nieur_e-Recherche-IA-%28FH%29/1445265433/",
+        "location": "Villeurbanne, France",
+        "posted": "2026-12-04",
+        "duration": "6 months",
+        "start": "2027-03",
+        "summary": "AI Research internship in the Data Science & AI department (Req ID 530060) focusing on uncertainty quantification of AI models applied to multivariate time series for railway predictive maintenance.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Stage - 6 mois - Data Scientist F/H",
+        "url": "https://jobsearch.alstom.com/job/Saint-Ouen-Stage-6-mois-Data-Scientist-FH/1461761333/",
+        "location": "Saint-Ouen, France",
+        "posted": "2026-11-30",
+        "duration": "6 months",
+        "start": "",
+        "summary": "Data Science internship in Digital & Integrated Systems (Req ID 531439) using Python and pyAgrum Bayesian networks for probabilistic diagnosis, multivariate time series, and causal inference on industrial equipment.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Stage 6 mois - Ingénieur.e Computer Vision & Inspections automatisées (F/H)",
+        "url": "https://jobsearch.alstom.com/job/Villeurbanne-Stage-6-mois-Ing%C3%A9nieur_e-Computer-Vision-&-Inspections-automatis%C3%A9es-%28FH%29/1448328133/",
+        "location": "Villeurbanne, France",
+        "posted": "2026-12-13",
+        "duration": "6 months",
+        "start": "2027-02",
+        "summary": "Computer Vision and AI internship (Req ID 531158) improving algorithms and field deployment for automated train and railway infrastructure inspection.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Stage - 6 mois - IA Evaluation & REQ Management Processes F/H",
+        "url": "https://jobsearch.alstom.com/job/Saint-Ouen-Stage-6-mois-IA-Evaluation-&-REQ-Management-Processes-FH/1444654933/",
+        "location": "Saint-Ouen, France",
+        "posted": "2026-12-03",
+        "duration": "6 months",
+        "start": "",
+        "summary": "AI & Data Science internship (Req ID 525188) integrating and evaluating machine learning / AI models for automated requirements classification, validation, and traceability.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Stage 6 mois - Ingénieur.e cybersécurité ferroviaire - Automatisation des tests cyber par IA (F/H)",
+        "url": "https://jobsearch.alstom.com/job/Villeurbanne-Stage-6-mois-Ing%C3%A9nieur_e-cybers%C3%A9curit%C3%A9-ferroviaire-Automatisation-des-tests-cyber-par-IA-%28FH%29/1464204533/",
+        "location": "Villeurbanne, France",
+        "posted": "2026-12-08",
+        "duration": "6 months",
+        "start": "2027-02",
+        "summary": "Product Cybersecurity internship (Req ID 531967) combining pentesting tools and AI to automate security evaluations of railway systems.",
+        "ai_relevance": "medium"
+      },
+      {
+        "title": "Stage - 6 mois - Architecture Cloud, Innovation TechOps & IA (F/H/Nb)",
+        "url": "https://jobsearch.alstom.com/job/Saint-Ouen-Stage-6-mois-Architecture-Cloud%2C-Innovation-TechOps-&-IA-%28FHNb%29/1457945633/",
+        "location": "Saint-Ouen, France",
+        "posted": "2026-11-17",
+        "duration": "6 months",
+        "start": "",
+        "summary": "Cloud Architecture and AI internship (Req ID 531199) designing, automating, and operating cloud platforms with AI-enabled TechOps.",
+        "ai_relevance": "medium"
+      },
+      {
+        "title": "Stage - 6 mois - documentaliste IA - Projet construction métro H/F",
+        "url": "https://jobsearch.alstom.com/job/Toulouse-Stage-6-mois-documentaliste-IA-Projet-construction-m%C3%A9tro-HF-31/1452098733/",
+        "location": "Toulouse, France",
+        "posted": "2026-11-26",
+        "duration": "6 months",
+        "start": "",
+        "summary": "Data analysis and AI internship on the Toulouse Metro Line C project developing KPI dashboards and exploring AI to process and track project documentation comments.",
+        "ai_relevance": "medium"
+      },
+      {
+        "title": "Stage 6 mois - Ingénieur.e Automatisation / Data / IA pour les outils de la Supply Chain (F/H)",
+        "url": "https://jobsearch.alstom.com/job/Villeurbanne-Stage-6-mois-Ing%C3%A9nieur_e-Automatisation-Data-IA-pour-les-outils-de-la-Supply-Chain-%28FH%29-69/1445291033/",
+        "location": "Villeurbanne, France",
+        "posted": "2026-12-04",
+        "duration": "6 months",
+        "start": "2027-01",
+        "summary": "Supply Chain digitalization internship (Req ID 531500) structuring production data and building automated scheduling and AI-assisted planning tools.",
+        "ai_relevance": "medium"
+      },
+      {
+        "title": "Stage - 6 mois - IA & Automatisation appliquées à la Trésorerie H/F",
+        "url": "https://jobsearch.alstom.com/job/Saint-Ouen-Stage-6-mois-IA-&-Automatisation-appliqu%C3%A9es-%C3%A0-la-Tr%C3%A9sorerie-HF/1455685933/",
+        "location": "Saint-Ouen, France",
+        "posted": "2026-12-08",
+        "duration": "6 months",
+        "start": "",
+        "summary": "Group Treasury internship (Req ID 532793) testing and deploying automation and AI tools for financial reporting, analysis, and decision support.",
+        "ai_relevance": "medium"
+      },
+      {
+        "title": "Stage 6 mois - Ingénieur.e Data (F/H)",
+        "url": "https://jobsearch.alstom.com/job/Villeurbanne-Stage-6-mois-Ing%C3%A9nieur_e-Data-%28FH%29/1445254133/",
+        "location": "Villeurbanne, France",
+        "posted": "2026-12-04",
+        "duration": "6 months",
+        "start": "2027-01",
+        "summary": "Data engineering internship (Req ID 530414) consolidating multi-source engineering workload data into automated reporting and dynamic KPI dashboards.",
+        "ai_relevance": "medium"
+      },
+      {
+        "title": "Stage - 6 mois - Gouvernance IA et Développement des Compétences (F/H/Nb)",
+        "url": "https://jobsearch.alstom.com/job/Saint-Ouen-Stage-6-mois-Gouvernance-IA-et-D%C3%A9veloppement-des-Comp%C3%A9tences-%28FHNb%29/1458369733/",
+        "location": "Saint-Ouen, France",
+        "posted": "2026-11-18",
+        "duration": "6 months",
+        "start": "",
+        "summary": "Internship in the Data & AI department (Req ID 531200) supporting AI governance, EU AI Act compliance readiness, and internal AI training programs.",
+        "ai_relevance": "low"
+      },
+      {
+        "title": "STAGE - Data & Outils Décisionnels - Design To Cost - F/H",
+        "url": "https://jobsearch.alstom.com/job/Ornans-STAGE-Data-&-Outils-D%C3%A9cisionnels-Design-To-Cost-FH-I/1440180433/",
+        "location": "Ornans, France",
+        "posted": "2026-11-19",
+        "duration": "6 months",
+        "start": "",
+        "summary": "Data & BI internship building cost-tracking dashboards and decision-support tools for the Design To Cost team.",
+        "ai_relevance": "low"
+      }
+    ],
+    "notes": "SAP SuccessFactors Recruiting Marketing (J2W/RMK) HTML site; no JSON endpoint tested, HTML search returned 67 France stage listings (duplicate FR/EN Req IDs deduplicated)."
+  },
+  {
+    "name": "Berger-Levrault",
+    "type": "company",
+    "city": "Boulogne-Billancourt",
+    "country": "France",
+    "website": "https://www.berger-levrault.com",
+    "careers_url": "https://www.berger-levrault.com/fr/travailler-chez-berger-levrault/offres-demploi-et-de-stage/",
+    "ats": "talentsoft",
+    "ats_details": {
+      "url": "https://berger-levrault-career.talent-soft.com/offre-de-emploi/liste-offres.aspx?LCID=1036",
+      "tenant": "berger-levrault-career",
+      "site": "",
+      "id": "",
+      "api_tested": "no"
+    },
+    "offers": [
+      {
+        "title": "STAGE RÉMUNÉRÉ - GraphRAG pour le code : des métamodèles au graphe de connaissance F/H",
+        "url": "https://berger-levrault-career.talent-soft.com/offre-de-emploi/emploi-stage-remunere-graphrag-pour-le-code-des-metamodeles-au-graphe-de-connaissance-f-h_7204.aspx",
+        "location": "Labège, France",
+        "posted": "2026-11-24",
+        "duration": "6 months",
+        "start": "2027-01 / 2027-02",
+        "summary": "R&D internship in the DRIT research team building a Famix-based code knowledge graph and local GraphRAG pipeline, benchmarking local small LLMs vs. cloud LLMs with telemetry.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "STAGE RÉMUNÉRÉ - Observabilité des usages de l'IA : coût financier et impact environnemental F/H",
+        "url": "https://berger-levrault-career.talent-soft.com/offre-de-emploi/emploi-stage-remunere-observabilite-des-usages-de-l-ia-cout-financier-et-impact-environnemental-f-h_7202.aspx",
+        "location": "Mauguio, France",
+        "posted": "2026-12-10",
+        "duration": "6 months",
+        "start": "2027-01 / 2027-02",
+        "summary": "R&D internship in the DRIT team instrumenting LLM APIs and AI agents (Python, OpenTelemetry, Grafana/Prometheus) to monitor cost and environmental footprint and optimize model/context selection.",
+        "ai_relevance": "high"
+      }
+    ],
+    "notes": "Corporate careers page embeds a Talentsoft iframe (berger-levrault-career.talent-soft.com). Talentsoft RSS handler returned 404, so HTML job pages were scraped directly (3 total stages open, 2 AI/R&D)."
+  },
+  {
+    "name": "BNP Paribas",
+    "type": "company",
+    "city": "Paris",
+    "country": "France",
+    "website": "https://group.bnpparibas",
+    "careers_url": "https://group.bnpparibas/emploi-carriere/",
+    "ats": "custom",
+    "ats_details": {
+      "url": "https://group.bnpparibas/emploi-carriere/toutes-les-offres",
+      "tenant": "bwelcome.hr.bnpparibas",
+      "site": "bnp-paribas",
+      "id": "JXVz1DQ",
+      "api_tested": "failed: group.bnpparibas returns 403 Forbidden (WAF); WTTJ job detail API returned 200 for individual slugs"
+    },
+    "offers": [
+      {
+        "title": "Stage - Data Consultant H/F",
+        "url": "https://www.welcometothejungle.com/fr/companies/bnp-paribas/jobs/stage-data-consultant-h-f_paris",
+        "location": "Paris, France",
+        "posted": "2026-12-14",
+        "duration": "",
+        "start": "",
+        "summary": "Internship in BNP Paribas CIB Analytics Consulting exploring and developing Machine Learning, Deep Learning, Generative AI, LLM, RAG, and agentic AI solutions alongside business teams.",
+        "ai_relevance": "high"
+      }
+    ],
+    "notes": "Primary careers site group.bnpparibas/emploi-carriere/ blocked automated requests with 403 Forbidden (WAF), and bwelcome.hr.bnpparibas redirects to candidate login. BNP Paribas cross-posts internships on Welcome to the Jungle (slug bnp-paribas, ref JXVz1DQ), where api.welcometothejungle.com confirmed Stage - Data Consultant H/F as published."
+  },
+  {
+    "name": "C-Clerc IA",
+    "type": "company",
+    "city": "Neuilly-sur-Seine",
+    "country": "France",
+    "website": "https://c-clerc.fr",
+    "careers_url": "https://www.welcometothejungle.com/fr/companies/c-clerc/jobs",
+    "ats": "welcometothejungle",
+    "ats_details": {
+      "url": "https://api.welcometothejungle.com/api/v1/organizations/c-clerc",
+      "tenant": "",
+      "site": "",
+      "id": "c-clerc",
+      "api_tested": "yes – returned 1 organization object (ref vtAY3n); jobs list endpoint returned 404"
+    },
+    "offers": [],
+    "notes": "Corporate site c-clerc.fr has no dedicated careers portal and links/uses Welcome to the Jungle (slug c-clerc, ref vtAY3n; based in Paris 8e / Neuilly-sur-Seine area). Only full-time sales roles (Account Executive, SDR) were found active on WTTJ; no AI/ML/Data internships are currently open."
+  },
+  {
+    "name": "COMECA",
+    "type": "company",
+    "city": "Angers (siège Saint-Mathieu-de-Tréviers)",
+    "country": "France",
+    "website": "https://www.comeca-group.com",
+    "careers_url": "https://www.comeca-group.com/carriere/espace-candidats/",
+    "ats": "custom",
+    "ats_details": {
+      "url": "https://www.comeca-group.com/wp-json/wp/v2/jobpost?per_page=50",
+      "tenant": "",
+      "site": "comeca-group.com",
+      "id": "jobpost",
+      "api_tested": "yes – returned 17 jobs"
+    },
+    "offers": [],
+    "notes": "Custom WordPress job board (jobpost CPT) with working WP REST API returning 17 open positions. Only one internship is listed (Stage Ingénieur électronique H/F in Le Mans, focused on PCB and hardware test benches); 0 AI/ML/Data internships open."
+  },
+  {
+    "name": "Essilor (EssilorLuxottica)",
+    "type": "company",
+    "city": "Charenton-le-Pont",
+    "country": "France",
+    "website": "https://www.essilorluxottica.com",
+    "careers_url": "https://careers.essilorluxottica.com/",
+    "ats": "successfactors",
+    "ats_details": {
+      "url": "https://careers.essilorluxottica.com/search/?q=stage&optionsFacetsDD_country=FR",
+      "tenant": "essilorluxottica",
+      "site": "careers.essilorluxottica.com",
+      "id": "",
+      "api_tested": "no"
+    },
+    "offers": [
+      {
+        "title": "STAGE - Apprentissage multitâche pour lunettes auditives H/F",
+        "url": "https://careers.essilorluxottica.com/job/Valbonne-STAGE-Apprentissage-multit%C3%A2che-pour-lunettes-auditives-HF/1451104933/",
+        "location": "Valbonne (Sophia Antipolis), France",
+        "posted": "2026-11-24",
+        "duration": "6 months",
+        "start": "2027-02 / 2027-04",
+        "summary": "R&D deep learning internship in the Nuance AI Audio team adding low-complexity acoustic scene classification onto an embedded neural speech denoiser for smart hearing glasses.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "STAGE - Quantification et compression de modèles IA (QAT) H/F",
+        "url": "https://careers.essilorluxottica.com/job/Valbonne-STAGE-Quantification-et-compression-de-mod%C3%A8les-IA-%28QAT%29-HF/1451612333/",
+        "location": "Valbonne (Sophia Antipolis), France",
+        "posted": "2026-11-25",
+        "duration": "6 months",
+        "start": "2027-02",
+        "summary": "R&D TinyML internship at Pulse Audition implementing Quantization-Aware Training (QAT) in PyTorch/ONNX for embedded audio enhancement neural networks on smart eyewear.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "STAGE - Smart EyeWear",
+        "url": "https://careers.essilorluxottica.com/job/Paris-STAGE-Smart-EyeWear/1448401333/",
+        "location": "Paris, France",
+        "posted": "2026-12-13",
+        "duration": "6 months",
+        "start": "2027-01",
+        "summary": "EdgeAI and embedded ML internship in the Smart Sensing R&D team collecting sensor data and optimizing CNN models for real-time near-vision context recognition on smart glasses.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "STAGE - Ingénieur(e) Data Sciences (H/F)",
+        "url": "https://careers.essilorluxottica.com/job/Paris-STAGE-Ing%C3%A9nieur%28e%29-Data-Sciences-%28HF%29/1437945933/",
+        "location": "Paris, France",
+        "posted": "2026-12-13",
+        "duration": "6 months",
+        "start": "2027-01",
+        "summary": "Data science R&D internship in the Presbyopia & Ageing team modeling relationships between VR visual tests, optometric measurements, and questionnaires in Python/R.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "STAGE - Operational Knowledge Engineer F/H",
+        "url": "https://careers.essilorluxottica.com/job/Cr%C3%A9teil-STAGE-Operational-Knowledge-Engineer-FH/1437466733/",
+        "location": "Créteil, France",
+        "posted": "2026-12-12",
+        "duration": "6 months",
+        "start": "2027-01",
+        "summary": "IT Operations internship designing a centralized knowledge management platform with automation and data governance to support future AI use cases.",
+        "ai_relevance": "medium"
+      },
+      {
+        "title": "STAGE - Développement de la Supply Chain Academy (H/F)",
+        "url": "https://careers.essilorluxottica.com/job/Cr%C3%A9teil-STAGE-D%C3%A9veloppement-de-la-Supply-Chain-Academy-%28HF%29/1455225733/",
+        "location": "Créteil, France",
+        "posted": "2026-12-05",
+        "duration": "6 months",
+        "start": "2027-01",
+        "summary": "Supply Chain transformation internship combining training program coordination with identifying AI use cases and deploying AI tools and agents.",
+        "ai_relevance": "low"
+      }
+    ],
+    "notes": "Corporate R&D/France roles are hosted on SAP SuccessFactors (careers.essilorluxottica.com, 29+ FR stages found); note jobs.essilorluxottica.com is a separate iCIMS/Jibe retail portal returning 0 France corporate jobs."
+  },
+  {
+    "name": "Forvia (ex-Faurecia)",
+    "type": "company",
+    "city": "Nanterre",
+    "country": "France",
+    "website": "https://www.forvia.com",
+    "careers_url": "https://careers.faurecia.com/",
+    "ats": "successfactors",
+    "ats_details": {
+      "url": "https://careers.faurecia.com/",
+      "tenant": "faurecia/Forvia",
+      "site": "RMK Career Site (SuccessFactors)",
+      "id": "",
+      "api_tested": "partially - careers.faurecia.com is reachable (200) but job detail/search endpoints timed out or returned 503/empty during testing; no public JSON API confirmed"
+    },
+    "offers": [
+      {
+        "title": "R&D Trainee/Intern",
+        "url": "https://careers.faurecia.com/FORVIA/job/R&D-TraineeIntern/68051-en_GB/",
+        "location": "Paris Tech Center, France",
+        "posted": "",
+        "duration": "",
+        "start": "",
+        "summary": "R&D internship at Forvia Paris Tech Center (Clarion Electronics) working on AI/3D vision in a real-world automotive context using camera and sensing technologies. (Opened page; full description partially loaded.)",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "R&D Intern",
+        "url": "https://careers.faurecia.com/job/NANTERRE-HQ-R%26D-Intern/67643-en_GB",
+        "location": "Nanterre HQ, France",
+        "posted": "",
+        "duration": "",
+        "start": "",
+        "summary": "Group R&D internship at Nanterre HQ participating in digital and AI projects within the Group R&D Department, helping align ongoing initiatives and make workflows leaner and more efficient. (Page opened but details partially rendered.)",
+        "ai_relevance": "medium"
+      },
+      {
+        "title": "HR Data Analyst intern",
+        "url": "https://careers.faurecia.com/job/HR-Data-Analyst-intern/67731-en_GB",
+        "location": "Nanterre HQ, France",
+        "posted": "",
+        "duration": "",
+        "start": "",
+        "summary": "HR intern in Group Talent Development team at Nanterre HQ focused on HR data analysis. (Page opened; limited details extracted due to site rendering.)",
+        "ai_relevance": "medium"
+      }
+    ],
+    "notes": "Careers portal is Forvia/Faurecia on SuccessFactors (careers.faurecia.com). Workday endpoints for forvia/faurecia returned 429 and SmartRecruiters company IDs returned 0 results; no public JSON API confirmed. Site was slow/returned 503 on some pages during testing (2026-12-16). Searched for stage/data/IA/ML/AI on the portal search; search results were not reliably extractable (0 parsed). Only offers whose pages were actually opened are listed; other AI/data internships may exist (e.g. AI Solutions Intern, Data Science Intern, Purchasing Trainee/Intern seen in search results but not fully verified/opened in detail)."
+  },
+  {
+    "name": "Jet Metal Technologies",
+    "type": "company",
+    "city": "Champagne-au-Mont-d'Or",
+    "country": "France",
+    "website": "https://www.jetmetal-tech.com",
+    "careers_url": "https://jetmetal-tech.com/en/why-join-jet-metal",
+    "ats": "custom",
+    "ats_details": {
+      "url": "https://jetmetal-tech.com/en/why-join-jet-metal",
+      "tenant": "",
+      "site": "",
+      "id": "",
+      "api_tested": "no public careers API found; site is a small corporate website with no job board/ATS endpoint detected"
+    },
+    "offers": [],
+    "notes": "Small industrial metallization company (~25 employees per site). No careers/jobs board or ATS (no Workday/Lever/Greenhouse/WTTJ/SmartRecruiters detected). 'Why join Jet Metal' page mentions internships generally but no current AI/ML/data internship offers found/posted. No current AI/data internship offer could be verified in 2026."
+  },
+  {
+    "name": "Latitude",
+    "type": "company",
+    "city": "Reims",
+    "country": "France",
+    "website": "https://www.latitude.eu",
+    "careers_url": "https://latitude.eu/jobs",
+    "ats": "custom",
+    "ats_details": {
+      "url": "https://latitude.eu/jobs",
+      "tenant": "",
+      "site": "",
+      "id": "",
+      "api_tested": "no public JSON careers API found; jobs page is Webflow (JS-rendered collection) - no Lever/Greenhouse/Workday/Ashby/Workable endpoint returned usable listings (Workable /latitude 404, Lever 404, Ashby 404, Workday 429)"
+    },
+    "offers": [],
+    "notes": "Latitude (space launcher, Reims) jobs page is a Webflow site; job listings appear JS-rendered and could not be reliably enumerated via static fetch. Attempted to open specific AI-related pages seen in search (IT & Artificial Intelligence Apprentice, System Engineer Intern, etc.); the 'IT & Artificial Intelligence Apprentice' URL returned 404 at time of check, and the System Engineer Intern (opened, https://latitude.eu/job/system-engineer-intern-f-m-d) is not AI/ML/data-focused. No current AI/ML/data science internship offer in France could be verified as open in 2026."
+  },
+  {
+    "name": "Orange France",
+    "type": "company",
+    "city": "Paris",
+    "country": "France",
+    "website": "https://www.orange.com",
+    "careers_url": "https://orange.jobs/fr/fr/search-results?keywords=stage%20data",
+    "ats": "phenom (orange.jobs / Phenom People)",
+    "ats_details": {
+      "url": "https://orange.jobs/fr/fr/search-results?keywords=stage%20data",
+      "tenant": "orange.jobs",
+      "site": "Phenom People career site",
+      "id": "",
+      "api_tested": "partially - search-results page embeds job data in page script (eagerLoadRefineSearch) and was fetched/parsed; no separate public JSON API endpoint confirmed ( /api/jobs returned 500)"
+    },
+    "offers": [
+      {
+        "title": "Stage - Automatisation des processus de détection et d'action d'optimisation du réseau mobile 4G/5G F/H",
+        "url": "https://orange.jobs/fr/fr/job/CTS-2026-54993",
+        "location": "Marseille, France",
+        "posted": "2026-12-16",
+        "duration": "",
+        "start": "",
+        "summary": "Stage à Marseille. Automatisation des processus de détection et d'action d'optimisation du réseau mobile 4G/5G : développement de workflows/arbres de décision et automatisation autour de données réseau (monitoring performance).",
+        "ai_relevance": "medium"
+      }
+    ],
+    "notes": "Orange.jobs is a Phenom People platform (JS-rendered). Job listings were extracted by parsing the embedded eagerLoadRefineSearch JSON in the search-results HTML (tested, returned data). Filtered to stage/internship AI/data-relevant offers in France posted 2026, excluding Orange Innovation (Châtillon) which is listed separately. Note: search results are paginated/limited in-page; there may be additional relevant offers beyond the first result set. Locations shown as posted (some list multiple cities)."
+  },
+  {
+    "name": "Orange Innovation",
+    "type": "company",
+    "city": "Châtillon",
+    "country": "France",
+    "website": "https://www.orange.com",
+    "careers_url": "https://orange.jobs/fr/fr/search-results?keywords=stage%20intelligence%20artificielle",
+    "ats": "phenom (orange.jobs / Phenom People)",
+    "ats_details": {
+      "url": "https://orange.jobs/fr/fr/search-results?keywords=stage%20intelligence%20artificielle",
+      "tenant": "orange.jobs",
+      "site": "Phenom People career site",
+      "id": "",
+      "api_tested": "partially - search-results page embeds job data in page script (eagerLoadRefineSearch) and was fetched/parsed; no separate public JSON API endpoint confirmed"
+    },
+    "offers": [
+      {
+        "title": "STAGE IA pour le sensing radio, suivi et classification de véhicules (F/H)",
+        "url": "https://orange.jobs/fr/fr/job/CTS-2026-55254",
+        "location": "Belfort, France",
+        "posted": "2026-12-16",
+        "duration": "",
+        "start": "",
+        "summary": "Stage (5 mois) chez Orange Innovation/Research à Belfort. Conception et évaluation d'un pipeline d'apprentissage profond pour la détection et la classification de véhicules à partir de données 5G (ISAC/sensing radio), dans le contexte 5G avancée/6G. Profil data science / deep learning.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Stage Data Scientist F/H - Traces synthétiques de mobilité et sémantique des territoires",
+        "url": "https://orange.jobs/fr/fr/job/CTS-2026-55544",
+        "location": "Belfort, France (aussi: Lannion, France)",
+        "posted": "2026-12-16",
+        "duration": "",
+        "start": "",
+        "summary": "Stage (5 mois) à Belfort/Lannion. Développement de modèles de traces de mobilité synthétiques cohérentes sémantiquement (approche type modèle de langage) pour encoder la sémantique des territoires; travail sur données de mobilité, data science/IA générative.",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "Stage - Traces de mobilité synthétiques pour l'analyse de la logistique du dernier kilomètre F/H",
+        "url": "https://orange.jobs/fr/fr/job/CTS-2026-55100",
+        "location": "Belfort, France",
+        "posted": "2026-12-15",
+        "duration": "",
+        "start": "",
+        "summary": "Stage (6 mois) à Belfort dans le cadre du projet collaboratif SMILE. évaluation de l'apport des traces de mobilité synthétiques pour analyser la logistique du dernier kilomètre; modélisation/analyse data de mobilité.",
+        "ai_relevance": "medium"
+      }
+    ],
+    "notes": "Orange.jobs (Phenom People) shared with Orange France. Per instructions, Orange Innovation = Châtillon / Orange Innovation. From the AI/data stage offers actually fetched in 2026, none were located in Châtillon (relevant stage offers found were in Belfort/Lannion/Marseille/Dijon). The search also surfaced non-stage roles (e.g. Chercheur IA NLP in Biot/Blagnac) which are not internships. No Châtillon-located AI/ML/data internship (stage) could be confirmed from fetched results; additional Châtillon offers may exist on orange.jobs. Three Belfort/Lannion offers moved here: their pages name Orange Innovation as the entity (checked 2026-12-16)."
+  },
+  {
+    "name": "Pierre Fabre",
+    "type": "company",
+    "city": "Castres",
+    "country": "France",
+    "website": "https://www.pierre-fabre.com",
+    "careers_url": "https://pierre-fabre.wd3.myworkdayjobs.com/external_career_site",
+    "ats": "workday",
+    "ats_details": {
+      "url": "https://pierre-fabre.wd3.myworkdayjobs.com/wday/cxs/pierre-fabre/external_career_site/jobs",
+      "tenant": "pierre-fabre",
+      "site": "external_career_site",
+      "id": "",
+      "api_tested": "attempted - warmup GET to site returned 200 but POST /wday/cxs/pierre-fabre/external_career_site/jobs returned 422 and job detail GET also returned 422; no usable data returned (possibly requires specific facets/headers)"
+    },
+    "offers": [],
+    "notes": "Workday tenant appears to be pierre-fabre/external_career_site (careers URL confirmed). Public CXS jobs endpoint was tested but returned HTTP 422 on both search and job-detail requests during this session, so no offers could be reliably fetched/confirmed via API. Web search surfaced past/possible stage refs (e.g. Data Scientist - Développement Pharmaceutique - Stage - H/F JR114254 in Haute-Garonne) but the job page could not be opened (500/422) to confirm it is current in 2026; therefore not listed as a confirmed offer."
+  },
+  {
+    "name": "Qantev",
+    "type": "company",
+    "city": "Paris",
+    "country": "France",
+    "website": "https://qantev.com",
+    "careers_url": "https://www.welcometothejungle.com/fr/companies/qantev/jobs",
+    "ats": "welcome_to_the_jungle",
+    "ats_details": {
+      "url": "https://www.welcometothejungle.com/fr/companies/qantev",
+      "tenant": "",
+      "site": "",
+      "id": "qantev",
+      "api_tested": "no - WTTJ company/jobs pages returned HTTP 202 anti-bot/challenge pages (not usable JSON/HTML content) when fetched; no Lever/Ashby/Workable/SmartRecruiters board found (all 404)"
+    },
+    "offers": [],
+    "notes": "Qantev uses Welcome to the Jungle for hiring (company slug 'qantev'). WTTJ pages were blocked by anti-bot response (HTTP 202) so offers could not be opened/verified directly. Web search indicated likely AI/data internships in Paris (e.g. Data Science Intern, AI Software Engineer Intern) on WTTJ, but per instructions only offers actually opened/fetched are reported; none could be opened, so no confirmed offer is listed."
+  },
+  {
+    "name": "Renault Group",
+    "type": "company",
+    "city": "Boulogne-Billancourt",
+    "country": "France",
+    "website": "https://www.renaultgroup.com",
+    "careers_url": "https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers",
+    "ats": "workday",
+    "ats_details": {
+      "url": "https://alliancewd.wd3.myworkdayjobs.com/wday/cxs/alliancewd/renault-group-careers/jobs",
+      "tenant": "alliancewd",
+      "site": "renault-group-careers",
+      "id": "",
+      "api_tested": "yes - POST to CXS jobs endpoint returned 200 with total=94 for search 'stage data' (after warmup); job detail endpoints returned 200 for opened offers"
+    },
+    "offers": [
+      {
+        "title": "CS27 Bac+5 - Stage Ingénieur IA, DATA et Digitalisation des outils d’intégration EE (H/F)",
+        "url": "https://alliancewd.wd3.myworkdayjobs.com/en-US/renault-group-careers/job/Guyancourt/CS27-Bac-5---Stage-Ingnieur-IA--DATA-et-Digitalisation-des-outils-d-intgration-EE--H-F-_JOBREQ_50280062",
+        "location": "Guyancourt, France",
+        "posted": "2026-12-11",
+        "duration": "",
+        "start": "",
+        "summary": "Société AMPERE SOFTWARE TECHNOLOGY Descriptif du poste Contexte et environnement de travail Le groupe Renault poursuit son engagement en faveur de la formation et de l’insertion professionnelle des jeunes, notamment par l’intermédiaire de l’alternance et des stages. Réalisez votre stage au sein de Renault Group et transformez vos connaissances en c",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "CS27 - Stage - BAC+5 - INGÉNIEUR IA GÉNÉRATIVE POUR LA VALIDATION DES SYSTÈMES ADAS (H/F)",
+        "url": "https://alliancewd.wd3.myworkdayjobs.com/en-US/renault-group-careers/job/Guyancourt/CS27-Stage-Bac-5-Ingnieur-IA-Gnrative-pour-la-Validation-des-Systmes-ADAS-H-F_JOBREQ_50276724",
+        "location": "Guyancourt, France",
+        "posted": "2026-12-11",
+        "duration": "",
+        "start": "",
+        "summary": "Société AMPERE SOFTWARE TECHNOLOGY Descriptif du poste Contexte et environnement de travail : Le monde automobile est en pleine transformation avec des enjeux technologiques, environnementaux et économiques majeurs. La Direction de l’Ingénierie de Renault Group recherche son(sa) futur(e) stagiaire Ingénieur(e) IA Générative pour la Validation des S",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "CS27 BAC+5 - Stage - Ingénieur : IA & automatisation des tests du cockpit digital – Software Defined Vehicle (SDV) (H/F)",
+        "url": "https://alliancewd.wd3.myworkdayjobs.com/en-US/renault-group-careers/job/Toulouse/CS27-BAC-5---Stage---Ingnieur---IA---automatisation-des-tests-du-cockpit-digital---Software-Defined-Vehicle--SDV---H-F-_JOBREQ_50281072",
+        "location": "Toulouse, France",
+        "posted": "2026-12-15",
+        "duration": "",
+        "start": "",
+        "summary": "Société AMPERE SOFTWARE TECHNOLOGY Descriptif du poste Contexte et environnement de travail : Renault Group poursuit son engagement envers les jeunes au travers de la formation par l’alternance et les stages. Réalisez votre stage au sein de Renault Group et transformez vos connaissances en compétences sur des projets concrets. Accompagné par un tut",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "CS27 BAC+5 - Stage - Data Scientist (H/F)",
+        "url": "https://alliancewd.wd3.myworkdayjobs.com/en-US/renault-group-careers/job/Guyancourt/CS27-BAC-5---Stage---Data-Scientist--H-F-_JOBREQ_50285894",
+        "location": "Guyancourt, France",
+        "posted": "2026-12-14",
+        "duration": "",
+        "start": "",
+        "summary": "Société RENAULT s.a.s. Descriptif du poste Contexte et environnement de travail : A la direction de la Qualité, au sein de l’Incidentologie, vous rejoindrez une équipe dédiée à l'amélioration continue de la gestion des incidents, visant l’excellence opérationnelle et la satisfaction de nos clients. Véritable carrefour entre la Qualité, l’ingénierie",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "CS27 - Stage - BAC+5 - DATA ENGINEERING (H/F)",
+        "url": "https://alliancewd.wd3.myworkdayjobs.com/en-US/renault-group-careers/job/Guyancourt/CS27---Bac-5-Stage-Data-Engineering--H-F-_JOBREQ_50279068",
+        "location": "Guyancourt, France",
+        "posted": "2026-12-11",
+        "duration": "",
+        "start": "",
+        "summary": "Société AMPERE SOFTWARE TECHNOLOGY Descriptif du poste Contexte et environnement de travail Renault poursuit son engagement envers les jeunes au travers de la formation par l’alternance et les stages. Cette politique volontariste positionne Renault comme un des contributeurs majeurs au développement de l’apprentissage en France. Dans le cadre de vo",
+        "ai_relevance": "high"
+      },
+      {
+        "title": "CS27 - STAGE - BAC+4/5 - Cadrage amont des liaisons au sols par approche data science - H/F",
+        "url": "https://alliancewd.wd3.myworkdayjobs.com/en-US/renault-group-careers/job/Le-Mans/CS27---STAGE---BAC-4-5---Cadrage-amont-des-liaisons-au-sols-par-approche-data-science---H-F_JOBREQ_50290791",
+        "location": "Le Mans, France",
+        "posted": "2026-12-15",
+        "duration": "",
+        "start": "",
+        "summary": "Société RENAULT s.a.s. Descriptif du poste Contexte et environnement de travail : Ces dernières années, l’Intelligence Artificielle est devenue un outil clé dans l’ingénierie automobile, notamment grâce aux approches de data science qui permettent de réduire les temps de développement des véhicules. Le stage proposé concerne le cadrage amont du sec",
+        "ai_relevance": "high"
+      }
+    ],
+    "notes": "Workday (alliancewd / renault-group-careers). CXS search API tested successfully (200) with warmup cookie; search 'stage data' returned total=94 postings. Offers listed are the AI/data-relevant internships among those whose job detail endpoints were actually fetched (6 confirmed). Many other stage postings exist on the tenant."
+  },
+  {
+    "name": "Schneider Electric",
+    "type": "company",
+    "city": "Rueil-Malmaison",
+    "country": "France",
+    "website": "https://www.se.com",
+    "careers_url": "https://careers.se.com/",
+    "ats": "workday",
+    "ats_details": {
+      "url": "https://schneiderele.wd3.myworkdayjobs.com/wday/cxs/schneiderele/External/jobs (candidate)",
+      "tenant": "schneiderele (candidate) / se (candidate)",
+      "site": "External (candidate)",
+      "id": "",
+      "api_tested": "attempted - warmup GET returned 200 for schneiderele/External and se/External but POST to CXS jobs endpoints returned 422; careers.se.com job pages returned 403. No usable data returned"
+    },
+    "offers": [],
+    "notes": "Schneider Electric careers are on careers.se.com (Workday-backed). Warmup requests succeeded but CXS jobs API POSTs returned HTTP 422 and direct job pages returned 403 (bot protection) during this session, so no offer could be fully opened/confirmed. Web search indicated relevant 2026 France internships (e.g. 'Stage - Ingénieur électronique et intelligence artificielle - F/H' in Eybens, https://careers.se.com/jobs/136257, and 'Stage à Data, IA & Innovation Collaborative à F/H' in Grenoble, https://careers.se.com/jobs/136130) but these pages could not be fetched (403) to confirm details; therefore not listed as confirmed offers."
+  },
+  {
+    "name": "Société Générale",
+    "type": "company",
+    "city": "Paris",
+    "country": "France",
+    "website": "https://www.societegenerale.com",
+    "careers_url": "https://careers.societegenerale.com/",
+    "ats": "custom (Taleo apply links; careers.societegenerale.com front-end)",
+    "ats_details": {
+      "url": "https://careers.societegenerale.com/",
+      "tenant": "",
+      "site": "",
+      "id": "",
+      "api_tested": "no public JSON search API found ( /api/jobs and search endpoints returned 404). Job detail pages are publicly fetchable (200) and contain apply links to socgen.taleo.net"
+    },
+    "offers": [
+      {
+        "title": "Analyste IA Agentique – Automatisation de stratégies de trading",
+        "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-ia-agentique-automatisation-de-strategies-de-trading-26000N87-fr",
+        "location": "La Défense, Île-de-France, France",
+        "posted": "2026-11-10",
+        "duration": "6 mois",
+        "start": "2027-03-01",
+        "summary": "Stage au sein du Model Risk Management (inspection/risque de modèle) sur les systèmes d'agents IA appliqués à l'automatisation de stratégies de trading : revue de littérature, architecture data marchés intraday, frameworks agentiques, évaluation des stratégies. Profil Bac+4/5, ML/LLM/IA agentique, Python/R.",
+        "ai_relevance": "high"
+      }
+    ],
+    "notes": "Careers site is careers.societegenerale.com (custom front-end) with applications via Taleo (socgen.taleo.net). No public JSON search API found. Several AI/data stage URLs seen in search results (e.g. 26000L4O, 26000H93, 273, 26000MTP) returned 410 (no longer available) when fetched on 2026-12-16; only 26000N87 was confirmed live. Additional AI/data internships may exist on the site but could not be enumerated via a working search endpoint."
+  }
+]

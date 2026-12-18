@@ -1,0 +1,29 @@
+:root {
+  font-family: "Instrument Sans Variable", "Instrument Sans", sans-serif;
+  color: #ECE8E2;
+  background: #17181B;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  font-weight: 400;
+  --bg: #17181B;
+  --panel: #1F2125;
+  --raised: #272A2F;
+  --line: #34373D;
+  --text: #ECE8E2;
+  --muted: #9B9EA4;
+  --accent: #E8692E;
+  --accent-hover: #F07A42;
+  --accent-tint: rgba(232, 105, 46, .14);
+  --info: #3BA7E0;
+  --ok: #3FA672;
+  --danger: #D9534F;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: var(--bg); }
+button, input, select, textarea { font: inherit; color: inherit; }
+button, a, summary, input, select, textarea { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+a { color: inherit; text-underline-offset: 3px; }
+button { cursor: pointer; }
+button:disabled { opacity: .55; cursor: not-allowed; }

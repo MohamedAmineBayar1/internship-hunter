@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Personal data: never commit
+config.yaml
+profile/cv.md
+profile/*.pdf
+output/
+data/*
+!data/targets/
+docs/
+
+# Web build
+web/node_modules/
+web/dist/
+
+# Local secrets
+.env
