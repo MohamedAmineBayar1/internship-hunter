@@ -85,7 +85,7 @@ def cmd_digest(args, cfg):
         result = digest.run_digest(conn, run_cfg, since=args.since, dry_run=args.dry_run)
     finally:
         conn.close()
-    log.info("Digest: %d offer(s), %s", result["rows"], result["html_path"])
+    log.info("Digest: %d offer(s), sent via: %s, %s", result["rows"], ", ".join(result["sent"]) or "nothing", result["html_path"])
 
 
 def _norm(text: str) -> str:
