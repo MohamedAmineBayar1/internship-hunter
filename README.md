@@ -196,6 +196,10 @@ To run it every morning:
 schtasks /Create /TN "InternshipHunter" /SC DAILY /ST 08:00 /TR "powershell -ExecutionPolicy Bypass -File \"<full path>\run_daily.ps1\""
 ```
 
+If Windows Task Scheduler is disabled on your PC, use the loop script instead: put a shortcut to
+`powershell -WindowStyle Hidden -ExecutionPolicy Bypass -File "<full path>\run_daily_loop.ps1"` in your
+Startup folder (`shell:startup`). It checks every 30 minutes and runs the search once a day after 08:00.
+
 ## Configuration (`config.yaml`)
 
 | Setting | What it does |
