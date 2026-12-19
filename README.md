@@ -31,8 +31,9 @@ ranking, and leaves the decisions to a human.
                                        SQLite + web dashboard + Excel tracker
 ```
 
-- **Collects** postings from job boards, public job APIs and the career pages (Greenhouse, Lever,
-  Ashby) of 30+ AI companies, then removes duplicates. A typical run fetches ~1,900 postings.
+- **Collects** postings from job boards, public job APIs, Workday career sites (Airbus, Air Liquide,
+  Renault, Pierre Fabre, Thales, Sanofi, Valeo), and the Greenhouse / Lever / Ashby career pages of
+  30+ AI companies, then removes duplicates. A typical run fetches ~1,900 postings.
 - **Filters** with explicit rules: internship level, AI/ML topic, minimum duration, start window,
   and postings that exclude visa sponsorship ("EU citizens only", "must have the right to work").
   Rules only drop *clear* mismatches; unclear cases go to the LLM.
@@ -85,7 +86,7 @@ This project was developed with AI coding agents in a plan → implement → rev
 
 | Layer | Tools |
 |---|---|
-| Collection | [JobSpy](https://github.com/speedyapply/JobSpy), public REST APIs (EuroJobs.ai, FreeHire, Greenhouse, Lever, Ashby, Adzuna) |
+| Collection | [JobSpy](https://github.com/speedyapply/JobSpy), public REST APIs (EuroJobs.ai, FreeHire, Greenhouse, Lever, Ashby, Workday CXS, Adzuna) |
 | Back end | Python, FastAPI, SQLite, Pydantic |
 | LLM | Google Gemini API (`google-genai`, structured JSON output), optional Anthropic Claude API |
 | Front end | React 19, TypeScript, Vite, React Router |
@@ -97,7 +98,8 @@ This project was developed with AI coding agents in a plan → implement → rev
 api/            FastAPI service: jobs, applications, CV, runs, targets
 hunter/
   scrape.py     LinkedIn / Indeed queries (term × location × site)
-  sources/      EuroJobs, FreeHire, company ATS boards, Adzuna, HelloWork / Glassdoor / Google
+  sources/      EuroJobs, FreeHire, company ATS and Workday boards, Adzuna, HelloWork / Glassdoor / Google
+  watch.py      lab career-page watcher (new offer links, saved snapshots)
   filters.py    rule filters: duration, start date, seniority, visa wording
   ai.py         LLM scoring and tailoring (Pydantic schemas for structured output)
   documents.py  DOCX/PDF rendering with the one-page fit loop
@@ -141,12 +143,52 @@ database and your applications stay on your machine.
 python run.py search                  # collect → filter → score → update the tracker
 python run.py search --no-ai          # free mode: collection and rule filters only
 python run.py search --max-queries 20 # quick test run
+python run.py score                   # score the kept backlog (no scraping), then export
+python run.py rescore --min-score 60  # rescore top kept matches (optional: --limit N)
 python run.py list                    # best matches in the terminal
 python run.py show <ID>               # full posting text
 python run.py status <ID> applied     # new|shortlisted|applied|interview|offer|rejected|ignored
 python run.py render <ID> <draft.json># build CV + letter from a tailored JSON draft
 python run.py tailor <ID>             # tailor through the Claude API (needs ANTHROPIC_API_KEY)
 ```
+
+## Daily digest
+
+`python run.py digest` reports the best **new** kept offers (score ≥ `digest.min_score`, found
+since the last digest) by Telegram and/or email, so you can tell whether something good
+appeared without opening the dashboard. It always writes
+`output/digest/digest_YYYY-MM-DD.txt` and `.html`; `--dry-run` only writes the files and does
+not send anything or update the state. With `digest.enabled: true`, the same digest also runs
+automatically at the end of `search` and `score`.
+
+The `digest:` section of `config.yaml` holds `enabled`, `min_score`, `app_url`, `send_empty`
+and the `telegram` / `email` on-off switches. Secrets are **never** stored in the config file;
+set them as user environment variables (then open a new terminal):
+
+```powershell
+setx TELEGRAM_BOT_TOKEN "123:ABC"     # placeholder: get your token from @BotFather on Telegram
+setx TELEGRAM_CHAT_ID "123456789"     # placeholder: your chat id, e.g. from @userinfobot or getUpdates
+setx SMTP_USER "smtp-user"            # placeholder: your SMTP login
+setx SMTP_PASSWORD "smtp-password"    # placeholder: your SMTP password / app password
+```
+
+Then put the recipient in `digest.email.to` and enable the channels you want. An enabled
+channel with missing variables logs one warning and is skipped; it never fails the run.
+
+```powershell
+python run.py digest
+python run.py digest --since 2026-12-18T00:00:00 --min-score 80 --dry-run
+```
+
+## Lab page watcher
+
+`python run.py watch` checks the `careers_url` of the labs in `data/targets/labs.json`, compares
+their links and text with `data/watch_state.json`, and writes `output/watch/watch_YYYY-MM-DD.txt`.
+The first run only saves a baseline; later runs flag new links likely to be offers (stage,
+internship, M2, PFE, PDF subjects, ...). `python run.py watch --dry-run` checks without saving
+state or a report. With `watch.enabled: true`, the watcher also runs at the end of `search`, and
+the digest includes its likely offers from today. A failed lab page is reported as an error and
+keeps its previous snapshot.
 
 To run it every morning:
 
@@ -166,6 +208,7 @@ schtasks /Create /TN "InternshipHunter" /SC DAILY /ST 08:00 /TR "powershell -Exe
 | `rules.need_visa_sponsorship` | drop postings that exclude sponsorship |
 | `ai.scoring_provider` | `gemini` (free) or `claude` (paid) |
 | `ai.max_jobs_to_score_per_run` | cap on LLM calls per run |
+| `ai.batch_size` | postings per Gemini scoring request |
 | `gemini.models` | free models tried in order when a daily quota runs out |
 | `sources.*` | enable/disable each extra source, add company ATS boards |
 

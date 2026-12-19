@@ -3,8 +3,11 @@ import logging
 import math
 import re
 import time
+from concurrent.futures import ThreadPoolExecutor
 
 from jobspy import scrape_jobs
+
+from hunter import db
 
 log = logging.getLogger("hunter")
 _applicants_by_job: dict[str, tuple[str | None, int | None]] = {}
@@ -88,15 +91,13 @@ def _queries(cfg):
                 yield dict(site_name=[other], search_term=term, location=loc), f"{other}/{loc}"
 
 
-def collect(cfg, max_queries: int | None = None):
-    """Run every (term x location x site) query. Failures are logged and skipped."""
+def _run_site(queries, cfg):
+    """Execute one site's queries in order, keeping its pause and LinkedIn retry."""
     s = cfg["search"]
-    jobs = []
-    for i, (params, label) in enumerate(_queries(cfg)):
-        if max_queries is not None and i >= max_queries:
-            break
+    results = []
+    for params, label, query_key in queries:
+        rows = []
         try:
-            rows = []
             for attempt in range(2):
                 df = scrape_jobs(results_wanted=s["results_per_query"], hours_old=s["hours_old"],
                                  description_format="markdown", verbose=0, **params)
@@ -105,8 +106,64 @@ def collect(cfg, max_queries: int | None = None):
                     break
                 time.sleep(20)  # LinkedIn rate limit (HTTP 429): wait and retry once
             log.info("  %-28s %-40s -> %d", label, params["search_term"], len(rows))
-            jobs.extend(rows)
         except Exception as e:  # sites block / change often; never stop the whole run
             log.warning("  %-28s %-40s -> failed: %s", label, params["search_term"], str(e)[:120])
+            rows = []
+        results.append((query_key, rows))
         time.sleep(s.get("pause_seconds", 2))
+    return results
+
+
+def collect(cfg, max_queries: int | None = None, with_query_stats: bool = False,
+            conn=None, all_queries: bool = False):
+    """Run board queries, grouped by site so different sites work in parallel.
+
+    Failures are logged and skipped. With `with_query_stats=True` return
+    ``(jobs, {query_key: rows})``; otherwise return just the jobs as before.
+    """
+    s = cfg["search"]
+    queries = list(_queries(cfg))
+    if max_queries is not None:
+        queries = queries[:max_queries]
+    items = [(params, label, f"{label}|{params['search_term']}") for params, label in queries]
+
+    own_conn = None
+    setting = s.get("skip_unproductive") or {}
+    if conn is None and not all_queries and setting.get("enabled"):
+        own_conn = db.connect()
+        conn = own_conn
+    try:
+        plan = (db.plan_query_keys(conn, [item[2] for item in items], cfg, all_queries=all_queries)
+                if conn is not None else None)
+        if plan is not None:
+            if plan.skipped or plan.recheck_number == plan.run_number:
+                log.info("  skipping %d unproductive queries (recheck on run %d)",
+                         len(plan.skipped), plan.recheck_number)
+            run_keys = set(plan.run)
+        else:
+            run_keys = None
+
+        groups: dict[str, list] = {}
+        for item in items:
+            if run_keys is not None and item[2] not in run_keys:
+                continue
+            groups.setdefault(item[1].split("/", 1)[0], []).append(item)
+
+        jobs = []
+        by_query = {}
+        if groups:
+            with ThreadPoolExecutor(max_workers=len(groups)) as pool:
+                futures = [pool.submit(_run_site, group, cfg) for group in groups.values()]
+                for future in futures:
+                    try:
+                        for key, rows in future.result():
+                            by_query[key] = rows
+                            jobs.extend(rows)
+                    except Exception as e:  # a broken worker must not stop the other sites
+                        log.warning("  site worker failed: %s", str(e)[:120])
+    finally:
+        if own_conn is not None:
+            own_conn.close()
+    if with_query_stats:
+        return jobs, by_query
     return jobs

@@ -18,12 +18,22 @@ class JobFit(BaseModel):
     start_window_match: Literal["yes", "no", "unknown", "flexible"]
     visa_sponsorship: Literal["offered", "not_offered", "unknown"] = Field(
         description="not_offered if the posting requires existing EU/UK/Swiss work rights or says no sponsorship")
+    visa_evidence: str = Field(default="", description=(
+        "When visa_sponsorship is not_offered: the exact sentence from the posting that says so, copied "
+        "word for word. Empty otherwise."))
     posting_language: str = Field(description="Language the posting is written in, e.g. English, French")
     required_languages: List[str]
     key_requirements: List[str]
     matching_strengths: List[str]
     gaps: List[str]
     summary: str = Field(description="One sentence: why apply or why not")
+
+class BatchFit(BaseModel):
+    job_id: str
+    fit: JobFit
+
+class BatchFits(BaseModel):
+    results: List[BatchFit]
 
 
 class Entry(BaseModel):
@@ -124,6 +134,9 @@ class Claude:
         system, user = score_prompt(job, self.rules)
         return self._parse(system, user, JobFit, effort="low")
 
+    def score_batch(self, jobs: list[dict]) -> dict[str, JobFit]:
+        return {str(j["id"]): self.score(j) for j in jobs}
+
     # ------------------------------------------------------------ tailoring
     def tailor(self, job: dict) -> TailoredDocs:
         lang = ("the same language as the job posting" if self.language == "auto" else self.language)
@@ -175,6 +188,7 @@ def score_prompt(job: dict, rules: dict) -> tuple[str, str]:
         "offered, or that existing work authorisation / EU citizenship is required; then score below 20. "
         "If the posting does not mention visas or work permits, set unknown and do NOT lower the score "
         "for it (most postings are silent and many companies still sponsor interns). "
+        "Not visa restrictions (keep unknown): asking to be resident in or willing to relocate to the country, on-site / in-office work, enrolment in a university, or rules that let non-EU students apply under a condition (for example a university confirmation that the internship is mandatory). When you set not_offered, copy the restricting sentence word for word into visa_evidence. "
         "Do not use general knowledge about a country's immigration rules as a gap. "
         "If duration or start date are not stated, mark them 'unknown' and do not penalise much. "
         "Base every strength and gap only on what the CV actually says."
@@ -225,23 +239,14 @@ class GeminiScorer:
         self.rules = cfg["rules"]
         self.profile = profile_block(cfg, cv_text)
 
-    def score(self, job: dict) -> JobFit:
-        system, user = score_prompt(job, self.rules)
-        config = self._types.GenerateContentConfig(
-            system_instruction=f"{system}\n\n{self.profile}",
-            response_mime_type="application/json",
-            response_schema=JobFit,
-            temperature=0.2,
-        )
+    def _generate(self, contents, config):
         busy = 0
         for model in list(self.models):
             for attempt in range(2):
                 try:
-                    resp = self.client.models.generate_content(model=model, contents=user, config=config)
+                    resp = self.client.models.generate_content(model=model, contents=contents, config=config)
                     self._time.sleep(self.pause)  # stay under the free per-minute limit
-                    if isinstance(resp.parsed, JobFit):
-                        return resp.parsed
-                    return JobFit.model_validate_json(resp.text)
+                    return resp
                 except self._errors.ClientError as e:
                     if e.code == 429 and attempt == 0:   # per-minute limit: wait once
                         self._time.sleep(30)
@@ -258,6 +263,43 @@ class GeminiScorer:
         if self.models and busy:
             raise RuntimeError("all Gemini models busy right now")
         raise QuotaExhausted("Free Gemini quota used up for today; remaining jobs will be scored next run")
+
+    def score(self, job: dict) -> JobFit:
+        system, user = score_prompt(job, self.rules)
+        config = self._types.GenerateContentConfig(
+            system_instruction=f"{system}\n\n{self.profile}",
+            response_mime_type="application/json",
+            response_schema=JobFit,
+            temperature=0.2,
+        )
+        resp = self._generate(user, config)
+        if isinstance(resp.parsed, JobFit):
+            return resp.parsed
+        return JobFit.model_validate_json(resp.text)
+
+    def score_batch(self, jobs: list[dict]) -> dict[str, JobFit]:
+        if not jobs:
+            return {}
+        if len(jobs) == 1:
+            return {str(jobs[0]["id"]): self.score(jobs[0])}
+        system, _ = score_prompt(jobs[0], self.rules)
+        prompt = system + "\nReturn results as {results:[{job_id,fit}]} for every job.\n" + "\n".join(
+            f'<job id="{j["id"]}">\nTitle: {j["title"]}\nCompany: {j["company"]}\nLocation: {j["location"]}\n{(j.get("description") or "")[:6000]}\n</job>'
+            for j in jobs)
+        config = self._types.GenerateContentConfig(
+            system_instruction=f"{system}\n\n{self.profile}",
+            response_mime_type="application/json",
+            response_schema=BatchFits,
+            temperature=0.2,
+        )
+        resp = self._generate(prompt, config)
+        parsed = resp.parsed if isinstance(resp.parsed, BatchFits) else BatchFits.model_validate_json(resp.text)
+        wanted = {str(j["id"]) for j in jobs}
+        result = {str(x.job_id): x.fit for x in parsed.results if str(x.job_id) in wanted}
+        missing = [j for j in jobs if str(j["id"]) not in result]
+        for j in missing:
+            result[str(j["id"])] = self.score(j)
+        return result
 
 
 def make_scorer(cfg: dict, cv_text: str):

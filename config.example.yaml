@@ -54,6 +54,12 @@ search:
   hours_old: 168              # only postings from the last 7 days
   pause_seconds: 4            # politeness delay between queries
 
+  # Skip board queries that kept no new postings in their last runs.
+  skip_unproductive:
+    enabled: true
+    min_runs: 3
+    recheck_every: 5          # retry every query on this run
+
 # ---------------- Internship rules ----------------
 rules:
   min_duration_months: 6
@@ -70,7 +76,8 @@ ai:
   # Claude settings (used only if scoring_provider: claude, or for `run.py tailor`)
   model: claude-opus-5-5
   effort: medium              # low | medium | high
-  max_jobs_to_score_per_run: 60
+  max_jobs_to_score_per_run: 300
+  batch_size: 8   # postings per Gemini request
   min_fit_score_to_show: 55
   # Language for tailored documents: "auto" = same language as the posting.
   document_language: auto   # auto = same language as the posting (French or English)
@@ -85,6 +92,18 @@ gemini:
 # Extra sources (hunter/sources). All free; Adzuna needs a free key (ADZUNA_APP_ID / ADZUNA_APP_KEY).
 sources:
   topic_queries: [machine learning, artificial intelligence, deep learning, computer vision, NLP, LLM, data science]
+  workday:       # public CXS API of employers' Workday career sites (no key)
+    enabled: true
+    pause_seconds: 2     # Workday rate-limits fast clients (HTTP 429)
+    queries: [stage, intern, internship, IA, data, machine learning]
+    boards:
+      - {name: Airbus, host: ag.wd3.myworkdayjobs.com, tenant: ag, site: Airbus}
+      - {name: Air Liquide, host: airliquidehr.wd3.myworkdayjobs.com, tenant: airliquidehr, site: AirLiquideExternalCareer}
+      - {name: Renault Group, host: alliancewd.wd3.myworkdayjobs.com, tenant: alliancewd, site: renault-group-careers}
+      - {name: Pierre Fabre, host: pierrefabre.wd3.myworkdayjobs.com, tenant: pierrefabre, site: External_Career_Site}
+      - {name: Thales, host: thales.wd3.myworkdayjobs.com, tenant: thales, site: Careers}
+      - {name: Sanofi, host: sanofi.wd3.myworkdayjobs.com, tenant: sanofi, site: SanofiCareers}
+      - {name: Valeo, host: valeo.wd3.myworkdayjobs.com, tenant: valeo, site: valeo_jobs}
   eurojobs:      # eurojobs.ai public API: IT jobs from employers' own boards, EU/UK/CH
     enabled: true
     queries: [intern, internship, praktikum, stage, stagiaire, thesis]
@@ -150,3 +169,24 @@ sources:
     countries: [gb, fr, de, nl, es, it, at, ch, be, pl]
     queries: [machine learning intern, AI internship, data science intern]
     pause_seconds: 1
+
+# ---------------- Lab page watcher ----------------
+watch:
+  enabled: true
+
+# ---------------- Daily digest ----------------
+# Secrets are NEVER stored here: use TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID,
+# SMTP_USER and SMTP_PASSWORD as environment variables (setx on Windows).
+digest:
+  enabled: true
+  min_score: 75
+  max_items: 20               # best unsent offers per digest
+  app_url: http://localhost:8600
+  send_empty: false
+  telegram:
+    enabled: false
+  email:
+    enabled: false
+    smtp_host: smtp.gmail.com
+    smtp_port: 587
+    to: ""

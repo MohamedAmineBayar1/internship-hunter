@@ -60,7 +60,7 @@ class RunManager:
             self.log_handle = RUN_LOG.open("w", encoding="utf-8")
             args = [sys.executable, "run.py", "search"]
             if kind == "score":
-                args.extend(["--max-queries", "0", "--no-extra"])
+                args = [sys.executable, "run.py", "score"]
             elif quick:
                 args.extend(["--max-queries", "20"])
             self.process = subprocess.Popen(
